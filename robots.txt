@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maelpinard.fr/sitemap.xml

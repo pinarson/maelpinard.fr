@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maël Pinard · Ingénierie créative : audiovisuel, lumière, interactif</title>
+<link rel="canonical" href="https://maelpinard.fr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maelpinard.fr/">
+<meta property="og:title" content="Maël Pinard · Ingénierie créative : audiovisuel, lumière, interactif">
+<meta property="og:description" content="Maël Pinard, technical producer & creative technologist à Nantes. Bureau d'études techniques audiovisuel, lumière et interactif : AMO, maîtrise d'œuvre, audit et direction technique.">
+<meta property="og:image" content="https://maelpinard.fr/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maelpinard.fr/#person","name":"Maël Pinard","jobTitle":"Technical producer & creative technologist","description":"Direction technique et production : ingénierie créative en audiovisuel, lumière et dispositifs interactifs.","url":"https://maelpinard.fr/","address":{"@type":"PostalAddress","addressLocality":"Nantes","addressCountry":"FR"},"knowsAbout":["Assistance à maîtrise d'ouvrage (AMO)","Maîtrise d'œuvre audiovisuelle","Direction technique","Lumière et LED","Dispositifs interactifs","TouchDesigner"]},{"@type":"WebSite","@id":"https://maelpinard.fr/#website","url":"https://maelpinard.fr/","name":"Maël Pinard","inLanguage":["fr","en"],"publisher":{"@id":"https://maelpinard.fr/#person"}}]}</script>
+<meta name="description" content="Maël Pinard, technical producer & creative technologist à Nantes. Bureau d'études techniques audiovisuel, lumière et interactif : AMO, maîtrise d'œuvre, audit et direction technique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: quiet header and text filters over large tiles, 3 per row (names on hover) with a full-width band to show more; a project opens as a wide hero, a row of key facts, lead + text, tools and credits, then an alternating gallery and the next project. */
+:root{
+  --stage:#0d0c0b;        /* page background, warm near-black */
+  --panel:#161412;        /* raised surfaces */
+  --line:#2a2622;         /* hairlines */
+  --ink:#ece6dd;          /* main text */
+  --ink-2:#968e83;        /* secondary text */
+  --tungsten:#e3b56b;     /* warm LED accent, used sparingly */
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --gut:max(16px,env(safe-area-inset-left,0px));
+  --gut-r:max(16px,env(safe-area-inset-right,0px));
+  --wrap:1440px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--stage);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--stage)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--tungsten);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut-r)}
+.mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--stage) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--f-display);font-weight:700;font-variation-settings:"wdth" 118;font-size:17px;letter-spacing:.01em}
+.brand span{color:var(--ink-2);font-weight:500}
+.nav{display:flex;gap:clamp(14px,3vw,32px);font-size:14px}
+.nav a{color:var(--ink-2);transition:color .2s}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--ink)}
+.nav .ext::after{content:" ↗";color:var(--tungsten)}
+.nav{align-items:center}
+.lang{font:500 11px/1 var(--f-mono);letter-spacing:.06em;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 9px;cursor:pointer}
+.lang:hover{border-color:var(--tungsten);color:var(--tungsten)}
+.brand,.nav a{white-space:nowrap}
+@media (max-width:860px){.brand span{display:none}}
+@media (max-width:560px){.nav{gap:14px;font-size:13px}}
+@media (max-width:440px){.nav{gap:12px}.nav a[href="#contact"]{display:none}}
+
+/* intro */
+.intro{padding-block:clamp(36px,6vw,80px) clamp(22px,3vw,36px)}
+.intro h1{font-family:var(--f-display);font-weight:700;font-variation-settings:"wdth" 112;font-size:clamp(26px,3.4vw,46px);line-height:1.08;letter-spacing:-.01em;max-width:24ch;text-wrap:balance;margin:0}
+.intro h1 em{font-style:normal;color:var(--tungsten)}
+.intro p{margin:20px 0 0;color:var(--ink-2);max-width:none;font-size:17px}
+
+/* filters: quiet text links */
+.filters{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:0 18px}
+.chip{font:400 11px/1.6 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);background:none;border:0;padding:0;cursor:pointer;transition:color .2s}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--tungsten);text-underline-offset:5px}
+.chip sup{display:none}
+
+/* large tiles, 3 per row, name centred on hover; a full-width band reveals the rest */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);padding-block:0 clamp(20px,3vw,32px)}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;display:block;aspect-ratio:5/3;max-width:100%;overflow:hidden;background:var(--panel)}
+.card img{width:100%;height:100%;object-fit:cover;filter:brightness(.9) saturate(.95);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .4s}
+.card:hover img,.card:focus-visible img{transform:scale(1.04);filter:brightness(.5) saturate(1)}
+.card .cap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px;text-align:center;opacity:0;transition:opacity .35s}
+.card:hover .cap,.card:focus-visible .cap{opacity:1}
+.card .cap b{font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;font-size:clamp(18px,1.9vw,26px);line-height:1.05;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+.card .cap span{font:400 11px var(--f-mono);letter-spacing:.06em;color:var(--ink)}
+@media (hover:none){.card .cap{opacity:1;justify-content:flex-end;align-items:flex-start;text-align:left;background:linear-gradient(transparent 45%,rgba(0,0,0,.65))}.card img{filter:brightness(.85)}}
+.more{display:block;width:100%;border:0;cursor:pointer;background:var(--tungsten);color:var(--stage);font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(15px,1.6vw,20px);padding:clamp(20px,2.6vw,30px) 16px;transition:filter .2s}
+.more:hover{filter:brightness(1.08)}
+.morewrap{padding-block:0 clamp(56px,8vw,112px)}
+.card[hidden]{display:none!important}
+
+/* lab */
+.labsec{border-top:1px solid var(--line);padding-block:clamp(40px,6vw,72px)}
+.labhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px;padding-block:0 18px}
+.labhead h2{margin:0;color:var(--ink);font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;font-size:clamp(24px,2.6vw,36px);line-height:1;letter-spacing:.01em}
+.sect-h{color:var(--ink);font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;font-size:clamp(24px,2.6vw,36px);line-height:1;letter-spacing:.01em;text-transform:uppercase}
+.labhead p{margin:0;color:var(--ink-2);font-size:15px}
+.labhead .ext{margin-left:auto;color:var(--ink-2)}
+.labhead .ext:hover{color:var(--ink)}
+.labhead .ext::after{content:" ↗";color:var(--tungsten)}
+.shorts{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(170px,19vw,250px);gap:clamp(10px,1.2vw,16px);overflow-x:auto;scroll-snap-type:x mandatory;padding-block:0 clamp(40px,6vw,72px);scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.short{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--panel);scroll-snap-align:start;cursor:pointer}
+.short img,.short video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.short video{opacity:0}
+.short.on video.ready{opacity:1}
+.short img.alt{opacity:0}
+.short img.alt.vis{opacity:1}
+.short img.kb{animation:kb 1.9s ease-out both}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+.short .bars{position:absolute;top:8px;left:10px;right:52px;display:flex;gap:3px;z-index:2}
+.short .bars i{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.28);transition:background .3s}
+.short .bars i.on{background:rgba(255,255,255,.9)}
+.short:hover>*:not(.meta){transform:scale(1.03)}
+.short .meta{position:absolute;inset:auto 0 0 0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.72));display:flex;flex-direction:column;gap:4px}
+.short .meta b{font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;font-size:clamp(15px,1.3vw,18px);line-height:1.05;text-transform:uppercase;color:var(--ink)}
+.short .meta span{font:400 10.5px var(--f-mono);letter-spacing:.06em;color:var(--ink-2)}
+.short .kind{position:absolute;top:10px;right:10px;font:500 10px var(--f-mono);letter-spacing:.06em;color:var(--ink);background:rgba(0,0,0,.45);border-radius:999px;padding:4px 8px}
+.sv{position:fixed;inset:0;z-index:60;background:rgba(8,7,6,.96);display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,40px);padding:calc(20px + env(safe-area-inset-top,0px)) var(--gut-r) calc(20px + env(safe-area-inset-bottom,0px)) var(--gut)}
+.sv[hidden]{display:none}
+.sv-stage{position:relative;height:min(88vh,860px);aspect-ratio:9/16;max-width:100%;border-radius:16px;overflow:hidden;background:#000}
+.sv-stage video,.sv-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sv-stage .bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:2}
+.sv-stage .bars i{flex:1;height:2px;background:rgba(255,255,255,.3)}
+.sv-stage .bars i.on{background:var(--ink)}
+.sv-side{max-width:300px;display:flex;flex-direction:column;gap:10px}
+.sv-side span{color:var(--ink-2);font-size:11px;letter-spacing:.06em}
+.sv-side h3{margin:0;font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);line-height:1.05;color:var(--ink)}
+.sv-side p{margin:0;color:var(--ink-2);font-size:15px;line-height:1.5}
+.sv-side a{color:var(--tungsten);font-size:14px}
+.sv-nav{display:flex;flex-direction:column;gap:10px}
+.sv button{font:500 15px var(--f-body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.sv-nav button{width:44px;height:44px}
+.sv-x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:var(--gut-r);padding:9px 14px;font-size:13px!important}
+@media (max-width:760px){.sv{flex-direction:column;justify-content:flex-start;padding-top:calc(60px + env(safe-area-inset-top,0px))}.sv-stage{height:auto;width:min(100%,calc(62vh*9/16))}.sv-side{max-width:none;width:min(100%,calc(62vh*9/16))}.sv-nav{flex-direction:row;position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:var(--gut)}}
+
+/* about */
+.about{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,112px)}
+.about .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+@media (max-width:900px){.about .cols{grid-template-columns:1fr}}
+.about h2{font-family:var(--f-display);font-weight:700;font-variation-settings:"wdth" 112;font-size:clamp(24px,2.6vw,34px);line-height:1.12;margin:0 0 18px;text-wrap:balance}
+.about p{margin:0 0 14px;max-width:60ch}
+.about h3{margin:0 0 12px}
+.ask{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:20px}
+.ask li{display:grid;gap:3px}
+.ask b{font-family:var(--f-display);font-weight:650;font-variation-settings:"wdth" 112;font-size:17px;line-height:1.25}
+.ask span{color:var(--ink-2);font-size:15px}
+.ask a{font:400 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-top:2px;justify-self:start}
+.ask a:hover{color:var(--tungsten)}
+.svc{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:14px}
+.svc b{display:block;font-weight:500}
+.svc span{color:var(--ink-2);font-size:15px}
+.about .miss{color:var(--ink-2);font-size:15px;margin:0 0 28px}
+.plain{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:6px}
+.tech{color:var(--ink-2);margin:0}
+
+/* contact / footer */
+.foot{border-top:1px solid var(--line);padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
+.foot .big{font-family:var(--f-display);font-weight:700;font-variation-settings:"wdth" 118;font-size:clamp(24px,3.4vw,44px);line-height:1}
+.foot .big a:hover{color:var(--tungsten)}
+.foot .links{display:flex;gap:20px}
+.foot .links a:hover{color:var(--ink)}
+
+/* project view */
+.project[hidden],.home[hidden]{display:none!important}
+.hero{position:relative;height:clamp(340px,72vh,780px);overflow:hidden;background:var(--panel)}
+.hero img{width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.hero .ttl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-inline:var(--gut) var(--gut-r);gap:10px}
+.hero h1{margin:0;font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 125;font-size:clamp(40px,8.4vw,128px);line-height:.95;letter-spacing:-.02em;text-wrap:balance;text-shadow:0 2px 40px rgba(0,0,0,.35)}
+.hero .mono{color:var(--ink)}
+.back{position:absolute;z-index:2;left:var(--gut);top:18px;font:500 13px var(--f-body);background:color-mix(in srgb,var(--stage) 70%,transparent);border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:999px;padding:8px 14px}
+.back:hover{background:var(--stage)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;margin:0;padding-block:26px;border-bottom:1px solid var(--line)}
+.facts div{min-width:0}
+.facts dt{font:400 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin:0 0 6px}
+.facts dd{margin:0;font-size:15px;line-height:1.4}
+@media (max-width:720px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,6vw,110px);padding-block:clamp(44px,6vw,88px)}
+@media (max-width:860px){.body{grid-template-columns:1fr}}
+.body .lead{font-family:var(--f-display);font-weight:650;font-variation-settings:"wdth" 112;font-size:clamp(22px,2.3vw,30px);line-height:1.2;margin:0;text-wrap:balance;max-width:24ch;align-self:start;position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px)}
+@media (max-width:860px){.body .lead{position:static}}
+.body h2{margin:30px 0 10px}
+.body .txt > h2:first-child{margin-top:4px}
+.body p{margin:0 0 14px;max-width:64ch}
+.body ul.list{margin:0 0 14px;padding-left:18px;max-width:64ch}
+.body ul.list li{margin-bottom:4px}
+.note{border-left:2px solid var(--tungsten);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px}
+.tour{overflow-x:auto;margin-top:10px}
+.tour table{border-collapse:collapse;font-size:14px;min-width:520px;width:100%}
+.tour td,.tour th{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.tour th{font:400 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.tour td:first-child{white-space:nowrap;font-family:var(--f-mono);font-size:12px;color:var(--ink-2)}
+
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,6vw,110px);padding-block:28px clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+@media (max-width:860px){.info{grid-template-columns:1fr}}
+.info h2{margin:0 0 14px}
+.cr{margin:0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:8px 24px;font-size:15px}
+.cr dt{color:var(--ink-2)}
+.cr dd{margin:0}
+@media (max-width:520px){.cr{grid-template-columns:1fr;gap:2px}.cr dd{margin-bottom:10px}}
+.tools{margin:0 0 18px;color:var(--ink)}
+.vid{display:inline-flex;gap:8px;font-weight:500;border-bottom:1px solid var(--tungsten);padding-bottom:2px}
+.vid:hover{color:var(--tungsten)}
+
+.subs{display:grid;gap:clamp(40px,6vw,88px);padding-block:0 clamp(56px,8vw,112px)}
+.sub{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(24px,3vw,40px)}
+@media (max-width:860px){.sub{grid-template-columns:1fr}}
+.sub button{all:unset;cursor:zoom-in;display:block;aspect-ratio:3/2;border-radius:10px;overflow:hidden;background:var(--panel)}
+.sub button:focus-visible{outline:2px solid var(--tungsten);outline-offset:3px}
+.sub button img{width:100%;height:100%;object-fit:cover}
+.sub h3{font-family:var(--f-display);font-weight:650;font-variation-settings:"wdth" 112;font-size:clamp(22px,2.2vw,30px);margin:0 0 6px;color:var(--ink)}
+.sub .who{margin:0 0 16px;color:var(--ink-2);font-size:14px}
+.sub p{margin:0 0 12px;max-width:60ch}
+.sub .r{color:var(--tungsten);font-size:14px;margin-top:16px}
+.gallery{display:grid;gap:clamp(8px,1.2vw,16px);padding-block:0 clamp(56px,8vw,112px)}
+.gallery{max-width:min(var(--wrap),1180px)}
+.gallery .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.gallery .pgrid button{aspect-ratio:4/3;overflow:hidden}
+.gallery .pgrid.por button{aspect-ratio:3/4}
+.gallery .pgrid img{width:100%;height:100%;object-fit:cover}
+.gallery .psolo{display:flex;justify-content:center}
+.gallery .pmix{display:grid;gap:clamp(8px,1.2vw,16px);align-items:start}
+.gallery .pmix img{width:100%;height:auto}
+.gallery .psolo.por button{width:calc(50% - clamp(4px,.6vw,8px))}
+@media (max-width:640px){.gallery .pmix{grid-template-columns:minmax(0,1fr)!important}.gallery .pgrid{grid-template-columns:minmax(0,1fr)}.gallery .psolo.por button{width:100%}}
+.gallery .row{display:grid;gap:clamp(8px,1.2vw,16px);grid-template-columns:1fr 1fr;align-items:start}
+.gallery .row.one{grid-template-columns:minmax(0,1fr);justify-items:center}
+.gallery .row.one button{width:min(100%,1040px)}
+.gallery button{all:unset;cursor:zoom-in;display:block;background:var(--panel);max-width:100%}
+.gallery button:focus-visible{outline:2px solid var(--tungsten);outline-offset:3px}
+.gallery img{width:100%;height:auto}
+.gallery video{display:block;width:100%;height:auto;background:var(--panel)}
+.gallery .vrow video{width:min(100%,1040px)}
+.gallery .vport video{width:min(100%,420px)}
+.gallery .row.one.vport button{width:min(100%,560px)}
+@media (max-width:640px){.gallery .row{grid-template-columns:1fr}}
+
+.next{display:block;position:relative;height:clamp(220px,38vh,380px);overflow:hidden;border-top:1px solid var(--line)}
+.next img{width:100%;height:100%;object-fit:cover;filter:brightness(.4);transition:filter .5s,transform .8s}
+.next:hover img{filter:brightness(.6);transform:scale(1.02)}
+.next .ttl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center;padding-inline:var(--gut) var(--gut-r)}
+.next b{font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 125;font-size:clamp(32px,6vw,84px);line-height:1;letter-spacing:-.015em}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,7,6,.94);display:flex;align-items:center;justify-content:center;padding:calc(24px + env(safe-area-inset-top,0px)) var(--gut-r) calc(24px + env(safe-area-inset-bottom,0px)) var(--gut)}
+.lb img{max-height:100%;max-width:100%;object-fit:contain}
+.lb button{position:absolute;font:500 13px var(--f-body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer}
+.lb .x{top:calc(14px + env(safe-area-inset-top,0px));right:var(--gut-r)}
+.lb .pv{left:var(--gut);bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+.lb .nx{right:var(--gut-r);bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+
+.phases{margin-top:clamp(56px,7vw,96px);padding-top:clamp(32px,4vw,48px);border-top:1px solid var(--line)}
+.ph-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;margin-bottom:clamp(20px,3vw,36px)}
+.ph-head h3{margin:0}.ph-head p{margin:0;color:var(--ink-2);max-width:60ch}
+.ph-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+@media (max-width:900px){.ph-grid{grid-template-columns:1fr}}
+.ph-svg svg{display:block;width:100%;max-width:620px;height:auto;margin-inline:auto;overflow:visible}
+.ph-svg .ring{fill:var(--panel);stroke:var(--line)}
+.ph-svg .rl{font:500 12.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;fill:var(--ink-2)}
+.ph-svg .seg path{transition:opacity .2s,filter .2s;stroke:var(--stage);stroke-width:1}
+.ph-svg .g0 path{fill:var(--tungsten)}.ph-svg .g1 path{fill:#cfc6b8}.ph-svg .g2 path{fill:#8c7046}
+.ph-svg .sl{font:700 13.5px var(--f-display);font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:.04em;fill:var(--stage);pointer-events:none}
+.ph-svg .seg circle{fill:var(--stage);stroke:var(--ink-2)}
+.ph-svg .sn{font:500 12px var(--f-mono);fill:var(--ink)}
+.ph-svg .seg.on path{filter:brightness(1.15)}.ph-svg .seg.on circle{stroke:var(--tungsten)}
+.ph-svg:has(.seg.on) .seg:not(.on) path{opacity:.45}
+.ph-svg .cyc{fill:none;stroke:var(--ink-2);stroke-width:1.5}.ph-svg marker path{fill:var(--ink-2)}
+.ph-svg .ct{font:650 19px var(--f-display);font-variation-settings:"wdth" 112;fill:var(--ink)}
+.ph-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.ph-list li[data-i]{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.ph-list li.on{background:var(--panel)}
+.ph-list .grp{margin:22px 0 4px;font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;margin:14px 0 6px;display:flex;align-items:center;gap:8px;color:var(--ink-2)}
+.ph-list .grp:first-child{margin-top:0}
+.ph-list .grp::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--tungsten)}
+.ph-list .grp.g1::before{background:#cfc6b8}.ph-list .grp.g2::before{background:#8c7046}
+.ph-list b{font-weight:500;display:flex;gap:10px;align-items:baseline}
+.ph-list b i{font:400 12px var(--f-mono);font-style:normal;color:var(--ink-2)}
+.ph-list span{grid-column:1;color:var(--ink-2);font-size:15px}
+.ph-list em{grid-column:2;grid-row:1;align-self:start;font:400 10.5px var(--f-mono);font-style:normal;letter-spacing:.06em;color:var(--tungsten);white-space:nowrap;padding-top:4px}
+.ph-key{display:flex;flex-wrap:wrap;gap:4px 18px;margin:16px 0 0;font-size:11px;text-transform:none;letter-spacing:.02em}
+.ph-key b{color:var(--tungsten);font-weight:500}
+
+.phases{margin-top:clamp(40px,5vw,64px)!important;padding-top:clamp(24px,3vw,36px)!important}
+.ph-head{margin-bottom:8px!important}
+.ph-svg svg{max-width:480px!important}
+.ph-list li[data-i]{display:flex!important;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding:8px 0!important}
+.ph-list li[data-i] span{font-size:14px}
+.ph-list .grp{margin:16px 0 2px!important}
+.ph-key{display:none!important}
+.ask{gap:12px!important}
+
+.meth{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-right:1px dotted var(--ink-2)}
+@media (max-width:900px){.meth{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mc{border-left:1px dotted var(--ink-2);padding:0 clamp(10px,1.2vw,16px);display:flex;flex-direction:column}
+.mh{position:relative;height:clamp(190px,20vw,280px);overflow:hidden;border-bottom:1px dotted var(--ink-2)}
+.mn{position:absolute;right:-.04em;bottom:-.16em;font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 100;font-size:clamp(170px,19vw,280px);line-height:1;color:#25211d;user-select:none}
+.mh h4{position:absolute;left:0;bottom:12px;margin:0;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(20px,2.1vw,31px);line-height:1;color:var(--tungsten);max-height:calc(100% - 4px)}
+.mc ul{list-style:none;margin:0;padding:14px 0 6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.mc li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:4px 4px;border-left:1px dotted var(--line)}
+.mc li:first-child{border-left:0}
+.mc svg{width:30px;height:30px;fill:none;stroke:var(--tungsten);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.mc li span{font-size:12.5px;line-height:1.3;color:var(--ink)}
+.mc li i{display:block;font:400 10px var(--f-mono);font-style:normal;letter-spacing:.04em;color:var(--ink-2);margin-top:2px}
+.about .meth-bar{max-width:none;margin:0;font-size:11px;border:1px dotted var(--ink-2);border-top:0;padding:10px 14px;text-align:center;color:var(--ink-2)}
+@media (max-width:600px){.mc ul{grid-template-columns:1fr;gap:4px;padding-top:10px}.mc li{flex-direction:row;text-align:left;border-left:0;gap:8px;align-items:center;padding:3px 0}.mc svg{width:22px;height:22px;flex:none}.mc li span{font-size:12.5px}.mh{height:170px}.mn{font-size:150px}}
+.svc.exp{gap:8px}
+.svc.exp span{font-size:14px}
+.intro h1{max-width:none}
+.intro h1 .nw{white-space:nowrap}
+@media (max-width:699px){.intro h1{font-size:min(26px,4.9vw)}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" data-home>Maël Pinard <span data-t="brand">Direction technique &amp; production</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#projets" data-home data-t="nav_proj">Projets</a>
+      <a href="#apropos" data-home data-t="nav_about">À propos</a>
+      <a href="#lab" data-home>Lab</a>
+      <a href="#contact" data-home>Contact</a>
+      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="home" id="home">
+    <div class="wrap intro">
+      <h1 data-th="intro_h">Technical producer. Lumière, LED, dispositifs <em>interactifs</em> et fabrication.</h1>
+      <p data-t="intro_p">J'accompagne artistes, agences et marques de l'idée à l'installation qui fonctionne : étude, prototypes, production, livraison et suivi en tournée.</p>
+    </div>
+    <div class="wrap" id="projets">
+      <div class="filters" role="group" aria-label="Filtrer par domaine" id="filters" hidden></div>
+      <div class="grid" id="grid"></div>
+      <div class="morewrap"><button class="more" id="more" type="button" data-t="more">Découvrir plus de projets</button></div>
+    </div>
+
+    <section class="about" id="apropos">
+      <div class="wrap cols">
+        <div>
+          <h2 data-t="ab_h">Faire exister une intention artistique, techniquement.</h2>
+          <p data-t="ab_p1">Je suis technical producer, basé à Nantes. Je fais le lien entre l'idée et sa réalisation : je comprends ce que veut produire l'artiste ou la marque, je choisis les technologies adaptées, je prototype, je coordonne les ingénieurs et les fabricants, puis je suis l'installation sur place et en tournée.</p>
+          <p data-t="ab_p2">Mes projets vont de l'installation d'art numérique à l'activation de marque, en passant par la scène et l'architecture lumière.</p>
+          <h3 class="mono" data-t="miss_h">Missions</h3>
+          <ul class="svc" id="miss-list"></ul>
+        </div>
+        <div>
+          <h3 class="mono" data-t="ask_h">Vous cherchez quelqu'un pour…</h3>
+          <ul class="ask" id="ask-list"></ul>
+          <h3 class="mono" data-t="doms">Domaines</h3>
+          <ul class="plain" id="dom-list"></ul>
+        </div>
+        <div>
+          <h3 class="mono" data-t="exp_h">Expertises</h3>
+          <ul class="svc exp" id="exp-list"></ul>
+          <h3 class="mono" data-t="tech">Technologies</h3>
+          <p class="tech" data-t="tech_p">TouchDesigner, MadMapper, Resolume, contrôleurs LED (Advatek, Ledbox, Digidot), ESP32, Fusion 360, Rhino, SketchUp, fabrication numérique, Prusa, Shaper Origin…</p>
+        </div>
+      </div>
+      <div class="wrap phases">
+        <div class="ph-head"><h3 class="mono" data-t="ph_h">Méthode</h3></div>
+        <div class="meth" id="meth"></div><p class="meth-bar mono" data-t="meth_bar"></p>
+      </div>
+    </section>
+
+    <section class="labsec" id="lab">
+      <div class="wrap">
+        <div class="labhead"><h2 class="mono" data-t="lab_h">Lab</h2><p data-t="lab_p">Projets personnels, prototypes et recherches d'atelier.</p></div>
+        <div class="shorts" id="labgrid"></div>
+      </div>
+    </section>
+  </section>
+
+  <article class="project" id="project" hidden></article>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="mono sect-h" style="margin:0 0 14px">Contact</p>
+      <p class="big"><a href="mailto:hello@maelpinard.fr" id="mail" data-t="mail">hello@maelpinard.fr</a></p>
+    </div>
+    <div class="links mono">
+      <a href="#" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</footer>
+
+<div class="sv" id="sv" hidden role="dialog" aria-modal="true" aria-label="Lab">
+  <div class="sv-stage" id="sv-stage"></div>
+  <div class="sv-side"><span class="mono" id="sv-yr"></span><h3 id="sv-t"></h3><p id="sv-l"></p><a id="sv-a" href="#">→</a></div>
+  <div class="sv-nav"><button type="button" id="sv-up" aria-label="Précédent">↑</button><button type="button" id="sv-dn" aria-label="Suivant">↓</button></div>
+  <button class="sv-x" id="sv-x" type="button" data-t="lb_x">Fermer</button>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Image en grand">
+  <img id="lb-img" alt="">
+  <button class="x" id="lb-x" type="button" data-t="lb_x">Fermer</button>
+  <button class="pv" id="lb-pv" type="button" data-t="lb_pv">← Précédente</button>
+  <button class="nx" id="lb-nx" type="button" data-t="lb_nx">Suivante →</button>
+</div>
+
+<script>
+/* ===== Données des projets (miroir de la base Notion PROJECTS) ===== */
+const P = [
+{slug:"pont-de-la-blanche",title:"Pont de la Blanche",year:"2026",dom:["Lumière & architecture"],cover:1,
+ sizes:[[2400,1792],[1600,888],[3024,4032],[1200,1600]],
+ lead:"41 tubes lumineux sur un ancien pont ferroviaire : le passage d'un train le jour, un moment de recueillement la nuit.",
+ client:"Commune de Bertrix / La Mutine",lieu:"Pont de la Blanche, Bertrix (Belgique)",role:"Conception technique, prévisualisation 3D, architecture système, distribution électrique, programmation lumière",
+ outils:["Nicolaudie","ESA Pro 2","Fusion 360","TouchDesigner"],
+ credits:[["Conception technique, architecture système & programmation lumière","Maël Pinard"],["Structures & fabrication","La Mutine"],["Maître d'ouvrage","Commune de Bertrix"]],
+ projet:["Le Pont de la Blanche porte l'ancienne ligne ferroviaire 163A, liée à l'activité ardoisière et minière de la région. Il est aujourd'hui un repère du paysage autour du site de la Morépire, à Bertrix.","La mise en lumière révèle l'ouvrage avec des modules de tubes lumineux posés sur le pont et autour de l'ancienne auberge, en contrebas. Sans reconstituer l'histoire de façon littérale, les séquences évoquent la mémoire des circulations ferroviaires : apparitions progressives, respirations lentes, passage d'un train dans le paysage.","Le jour, une animation plus rythmée évoque le passage du train. Au crépuscule, les deux programmations alternent. La nuit, jusqu'à deux heures après le coucher du soleil, fondus lents et dégradés de couleurs installent un moment de recueillement."],
+ role_txt:["J'ai assuré la conception technique lumière, la prévisualisation 3D, l'architecture du système et la programmation. L'installation compte 41 tubes en PMMA satiné équipés de LED RGBW : 30 sur le pont, en 6 modules de 5, et 11 de hauteurs variées autour de l'auberge.","J'ai conçu la distribution électrique et le contrôle : 41 drivers LED DMX. Un contrôleur Nicolaudie DINA-DR2 allume l'installation au lever du soleil et l'éteint deux heures après le coucher, toute l'année."]},
+{slug:"museum-connections",title:"Museum Connections",year:"2026",dom:["Activations de marque"],cover:1,
+ sizes:[[1280,720],[480,852],[3024,4032]],
+ lead:"Un hologramme en duplex dans une armoire : au salon Museum Connections, les visiteurs parlent en direct avec une personne filmée à Nantes.",
+ client:"The Immersers",lieu:"Museum Connections, Paris · studio à Nantes",role:"Direction technique, R&D streaming temps réel, développement TouchDesigner, intégration",
+ outils:["TouchDesigner","WebRTC","OBS","NDI"],
+ credits:[["Direction technique","Maël Pinard"],["Développement","Gustave Pousse"],["Scénographie & client","The Immersers"],["Fabrication du dispositif holographique","Valentin Janequin"]],
+ projet:["Pour son stand au salon Museum Connections, The Immersers s'est appliqué à lui-même ce qu'il propose à ses clients : transformer un lieu en destination. Au cœur du stand, une armoire laquée cache un écran et un film optique incliné à 45°. Dans un décor miniature éclairé comme une maquette, la personne filmée à Nantes apparaît en hologramme, assise à son bureau, et répond aux visiteurs en direct, image et son, dans les deux sens.","L'enjeu : une présence crédible, sans aucune trace de technologie à l'écran ni latence qui casse la conversation."],
+ role_txt:["J'ai assuré la direction technique de la R&D à l'exploitation. Les outils de visio grand public ajoutent des overlays et maîtrisent mal la compression : nous avons développé une solution WebRTC sur mesure avec le développeur Gustave Pousse.","J'ai conçu les deux kits, un mini-studio de captation à Nantes et l'intégration dans le meuble à Paris, et dessiné le caisson qui accueille l'écran et le film à 45°, fabriqué par Valentin sous ma direction. Faute de ligne dédiée sur le salon, le réseau reposait sur la 5G : j'ai dimensionné les flux et prévu deux opérateurs pour pouvoir basculer."]},
+{slug:"ocean-race-europe",title:"The Ocean Race Europe",year:"2025",dom:["Activations de marque"],cover:1,
+ sizes:[[4032,3024],[1600,1200],[1600,1200]],
+ videos:[{f:"v01",w:1280,h:720},{f:"v02",w:1280,h:720}],
+ lead:"Un cockpit de course au large immersif : quatre écrans, un sélecteur et des scénarios jour et nuit pilotés par un seul lecteur vidéo 4K.",
+ client:"Novelty",lieu:"Carquefou, puis étapes de la course",role:"Programmation, scénarios interactifs, pilotage lumière, intégration",
+ outils:["BrightSign XC4055","GPIO","Relais","Éclairage"],
+ credits:[["Programmation, interactivité & intégration","Maël Pinard"],["Agence","Novelty"],["Événement","The Ocean Race Europe"]],
+ projet:["Pour The Ocean Race Europe, l'agence Novelty a construit une réplique de cockpit de bateau de course qui suit la course de port en port. Les visiteurs s'installent entre les winchs et les écrans d'instruments : la mer défile derrière les hublots, les écrans affichent la cartographie et la météo, et la lumière passe du jour à la nuit."],
+ role_txt:["J'ai programmé l'ensemble du cockpit sur un lecteur BrightSign à quatre sorties HDMI : deux écrans 65\" derrière les hublots pour l'immersion, et deux écrans 24\" d'instruments pour la cartographie marine et la météo.","L'animateur pilote l'expérience depuis un sélecteur tactile : accueil des visiteurs, présentation du parcours, navigation de jour, navigation de nuit, et une séquence complète qui enchaîne les scénarios. Chaque scénario commande aussi la lumière via le GPIO du lecteur : plafond LED blanc le jour, seulement le rouge du tableau de bord la nuit, comme à bord.","J'ai documenté l'installation dans un wiki, raccordements, scénarios et mise à jour à distance, pour que l'équipe puisse faire évoluer les contenus pendant la tournée."]},
+{slug:"breguet",title:"Breguet",year:"2025",dom:["Activations de marque"],cover:1,
+ sizes:[[3024,4032],[4032,3024],[3024,4032],[3024,4032],[3024,4032]],
+ lead:"« Les Tiroirs du Temps », installation interactive pour le 250ᵉ anniversaire de la maison horlogère Breguet.",
+ client:"Breguet · LSD x Hopscotch Luxe",lieu:"Shanghai, Genève, Paris, Londres, New York",role:"Dispositifs interactifs, scénographie, électronique",
+ outils:["TouchDesigner","IOCORE","Fusion 360"],
+ credits:[],
+ projet:["Au sein de 61FPS, j’ai accompagné le déploiement international de l’installation interactive « Les Tiroirs du Temps », présentée successivement à Shanghai, Genève, Paris, Londres et New York.", "Cette scénographie à mi-chemin entre l’univers muséal et le retail mettait en lumière les grandes innovations techniques et les inventions emblématiques qui ont marqué l’histoire de la marque. Chaque tiroir invitait les visiteurs à découvrir un savoir-faire, un mécanisme ou une avancée horlogère à travers une expérience interactive.", "Au total, dix dispositifs interactifs sur mesure ont été conçus pour offrir une expérience fluide, robuste et adaptée aux contraintes d’exploitation d’un réseau international de boutiques de prestige."]},
+{slug:"win-on-air",title:"Win On Air",year:"2024",dom:["Activations de marque"],cover:1,
+ sizes:[[1599,1527],[1000,1333],[963,768]],
+ lead:"Jeux d'arcade pour la campagne Nike « Air For Athletes », déployés à Paris, Berlin, Barcelone et Londres.",
+ client:"Nike",lieu:"Paris, Berlin, Barcelone, Londres",role:"Gestion de projet technique, dispositifs interactifs, fabrication numérique",
+ outils:["TouchDesigner","Fusion 360","Impression 3D"],
+ credits:[["Gestion de projet & dispositifs","Maël Pinard (61FPS)"],["Application TouchDesigner & CMS","61FPS"],["Contenus graphiques & audiovisuels","UVS"],["Partenaire","KMF"]],
+ role_txt:["Au sein de 61FPS, j'ai conçu et réalisé des dispositifs sur mesure intégrés à la scénographie de l'activation. J'ai supervisé le sourcing du matériel électronique et coordonné le projet pour son déploiement dans quatre grandes villes européennes.",
+ "61FPS a développé une application TouchDesigner avec classement local et global, et un CMS pour configurer les pods, gérer les contenus en plusieurs langues et centraliser les données des parties jouées. Nous avons travaillé de près avec l'équipe de fabrication des kiosques (KMF) pour intégrer la maquette graphique et les médias fournis par le studio UVS."]},
+{slug:"motion-motion",title:"Motion Motion",year:"2024",dom:["Installations artistiques"],cover:1,
+ sizes:[[1200,1600],[1200,1600],[1792,2400],[3024,4032]],
+ lead:"Festival de motion design à Stereolux, Nantes : sortir les œuvres de l'écran.",
+ client:"Motion Motion Festival",lieu:"Stereolux, Nantes",role:"Soutien à la direction technique",
+ outils:["MadMapper","TouchDesigner"],
+ credits:[["Soutien direction technique","Maël Pinard"],["Développement","Louis Voreux"],["Artistes","Dino Voodoo, Vincent Viriot aka FMK7"],["Festival","Motion Motion, Stereolux"]],
+ projet:["Le festival Motion Motion rassemble chaque année à Nantes professionnels, artistes et passionnés autour de projections, installations, conférences et ateliers consacrés au motion design."],
+ role_txt:["J'ai supervisé techniquement plusieurs installations, en accompagnant des artistes de motion design dans l'adaptation de leurs œuvres à des formes de diffusion alternatives, pour dépasser le cadre de l'écran."],
+ extra:{h:"Œuvres accompagnées",list:["<b>Starseed</b>, Dino Voodoo : une fresque qui dépeint un voyage cosmique, de Sirius à la géométrie sacrée.","<b>Les Cariatides</b>, Vincent Viriot aka FMK7 : la caryatide de l'Érechthéion scannée en 3D, fracturée et mise en mouvement."]}},
+{slug:"city-garage",title:"City Garage",year:"2023",dom:["Activations de marque","Lumière & architecture"],cover:1,
+ sizes:[[3024,4032],[3024,4032],[3024,4032],[3024,4032],[3024,4032]],
+ lead:"CUPRA transforme les vitrines de son City Garage parisien en show lumineux pour les fêtes.",
+ client:"D2 / CUPRA",lieu:"Paris",role:"Conception lumière, AMO éclairage LED, modélisation 3D",
+ outils:["TouchDesigner","MadMapper","Fusion 360","Advatek","Ledbox","Impression 3D"],
+ credits:[["Conception lumière & structures LED","Maël Pinard (61FPS)"],["Diffusion vidéo","61FPS"],["Partenaires","TETRO, TRAFIK"]],
+ video:"https://www.youtube.com/watch?v=AjnKhvvWXuQ",
+ projet:["Visible de l'extérieur comme de l'intérieur, le show propose une lecture moderne des illuminations de Noël, fidèle à l'univers de la marque."],
+ role_txt:["Au sein de 61FPS, nous avons conçu et réalisé deux structures lumineuses sur mesure, intégrées dans l'encadrement des vitrines. Mon expertise en éclairage LED a permis de répondre vite aux attentes du client, sur le rendu comme sur le contrôle dynamique de la lumière.","Un système de diffusion vidéo synchronisé avec la création lumineuse a été développé et installé par 61FPS pour l'écran de l'espace intérieur."]},
+{slug:"grand-palais",title:"Palais Augmenté",year:"2023",dom:["Installations artistiques"],cover:4,
+ sizes:[[1920,1280],[576,799],[3072,4080],[2000,1506]],
+ lead:"Exposition Habeas Corpus pour la 3e édition du Palais Augmenté, au Grand Palais.",
+ client:"Fisheye Immersive",lieu:"Grand Palais, Paris",role:"Gestion de projet technique, conception et modélisation 3D",
+ outils:["Fusion 360","Impression 3D"],
+ credits:[["Gestion de projet & supports d'écrans","Maël Pinard (61FPS)"],["Artistes","Sam Madhu, Romain Gauthier, Inès Alpha, Kami"],["Partenaires","Zyva Studio, PAF Atelier"]],
+ projet:["Le Palais Augmenté, festival d'expérimentation numérique organisé par la RMN – Grand Palais et Fisheye, mettait à l'honneur des artistes émergents dans l'exposition Habeas Corpus."],
+ role_txt:["J'ai conçu et réalisé des supports d'écrans sur mesure pour une scénographie épurée : montés sur rail avec courroie, ils permettent au spectateur d'ajuster l'écran à sa hauteur.","J'ai aussi assuré la supervision technique des installations, en accompagnant les artistes dans l'adaptation de leurs œuvres aux dimensions du Grand Palais."]},
+{slug:"echophone",title:"Echophone",year:"2022",dom:["Spectacle vivant & musique"],cover:1,
+ sizes:[[1920,1080],[600,600]],
+ videos:[{f:"v01",w:1280,h:814}],video:"https://vimeo.com/782713175",
+ lead:"Un saxophone baryton augmenté, huit haut-parleurs en cercle et une lumière interactive : un voyage sonore à 360° où le musicien dialogue avec son propre écho.",
+ client:"La Boîte à Sourdine",lieu:"Le 37e Parallèle, Tours (résidence de création)",role:"Aide à la mise en place du dispositif vidéo et lumière",
+ outils:["TouchDesigner","Ableton Live"],
+ credits:[["Conception, composition, interprétation","Antonin Chaumet"],["Accompagnement à la composition","Rémi Dury"],["Direction technique, tournée","Julien Helin"],["Accompagnement scénique, graphisme, photos","Sandrine Salzard"],["Dispositif vidéo et lumière (résidence)","Maël Pinard"]],
+ projet:["Echophone, Digression d'un Baryton, est une pièce de chambre pour saxophone baryton amplifié, entre musique contemporaine, électro-acoustique et numérique. Le musicien y est à la fois soliste et chef d'orchestre, en dialogue avec son propre écho.","Huit haut-parleurs disposés en cercle deviennent des instruments et forment une sculpture sonore autour de chaque spectateur, assis au cœur de l'installation. Une lumière interactive accompagne ce voyage, du grondement de la terre au chant des oiseaux."],
+ role_txt:["En 2022, j'ai rejoint l'équipe en résidence de création au 37e Parallèle, à Tours, pour aider à mettre en place le dispositif vidéo et lumière du spectacle.","J'ai travaillé avec TouchDesigner et Ableton Live. La pièce a ensuite été créée en 2023 à la Maison de la Culture de Bourges et jouée en tournée jusqu'en 2026."]},
+{slug:"le-grand-numero",title:"Le Grand Numéro",year:"2022",dom:["Activations de marque"],cover:1,
+ sizes:[[1024,768],[3072,4080]],
+ lead:"Douze dispositifs interactifs pour la mise en scène des parfums Chanel au Grand Palais Éphémère.",
+ client:"Chanel",lieu:"Grand Palais Éphémère, Paris",role:"Gestion de projet, dispositifs interactifs, modélisation 3D",
+ outils:["TouchDesigner","Fusion 360","Impression 3D"],
+ credits:[["Gestion de projet & dispositifs interactifs","Maël Pinard (61FPS)"],["Partenaire","LSD"]],
+ video:"https://www.facebook.com/chanel/videos/1029263518463862/",
+ projet:["Chanel propose aux amoureux du parfum une mise en scène festive et immersive au cœur de ses senteurs les plus emblématiques."],
+ role_txt:["Au sein de 61FPS, j'ai conçu des dispositifs sur mesure intégrés à la scénographie : déclenchement de la lumière, des séquences sonores et vidéo. Digicode sur mesure, sérigraphie sur silicone, boutons de tableau de bord, téléphones vintage détournés pour lancer des séquences sonores aléatoires.","Les 12 installations étaient reliées en réseau pour suivre leur état en temps réel pendant l'exposition. J'ai supervisé une grande partie de leur intégration."]},
+{slug:"l-aurore",title:"L'Aurore",year:"2022",dom:["Lumière & architecture","Installations artistiques"],cover:6,
+ sizes:[[1024,768],[609,811],[3024,4032],[980,653],[2396,1348],[863,567]],videos:[{f:"v01",w:1280,h:720}],
+ lead:"Une sculpture flottante de 150 mètres de toile illuminée qui évoque une aurore boréale au Magmaa Food Hall.",
+ client:"VOUS Design / Groupe Chessé",lieu:"Magmaa Food Hall, Nantes",role:"LED design, création lumière temps réel, interface de contrôle",
+ outils:["TouchDesigner","Rhino","Digidot","Art-Net","Ledbox"],
+ credits:[["LED design, lumière & interface","Maël Pinard"],["Architecture & design","VOUS"],["Porteur de projet","Groupe Chessé"],["Sélection","SAMOA"],["Photo MAGMAA","Stéphane Chalmeau"]],
+ projet:["Suspendue entre les poteaux de la halle centenaire, la sculpture dévoile quatre tableaux lumineux, du coucher à la nuit, et se prolonge à l'extérieur pour les passants."],
+ role_txt:["Avec le collectif VOUS, j'ai accompagné le projet de l'étude à la livraison. L'installation se compose de 25 cirrus en aluminium cintré et de toiles acoustiques qui diffusent une lumière douce et mouvante.","J'ai créé des tableaux génératifs autour d'un mouvement lumineux perpétuel, et un outil qui produit des flux aléatoires ponctués d'éléments perturbateurs. Le tout se pilote depuis une interface au bar central, pour adapter l'ambiance aux événements."]},
+{slug:"limbes",title:"Limbes",year:"2022",dom:["Installations artistiques"],cover:1,
+ sizes:[[2200,835],[1200,800]],
+ lead:"Une installation vidéo immersive de Nico Neefs, au Festival Constellation de Metz.",
+ client:"Nico Neefs",lieu:"Musée de La Cour d'Or, Metz",role:"Scénographie, gestion de projet technique",
+ outils:["MadMapper","SketchUp"],
+ credits:[["Scénographie & gestion de projet","Maël Pinard"],["Artiste","Nico Neefs"],["Festival","Constellation, Metz"],["Photographie","Thierry Hauy"]],
+ projet:["Limbes interroge le temps, les cycles et nos présences. Inspirée des croyances sur la transition des âmes, l'œuvre est un ballet d'univers suspendus où les corps lévitent à leur propre rythme."],
+ role_txt:["Avec l'artiste, j'ai développé le dispositif d'accroche des supports de projection et mené des recherches sur les matériaux, notamment des toiles transparentes. Une double projection en vis-à-vis fusionne les matières vidéo et donne aux danseurs une impression d'apesanteur."]},
+{slug:"flux",title:"FluX",year:"2021",dom:["Installations artistiques","Spectacle vivant & musique"],cover:1,
+ sizes:[[1280,720],[1280,720],[1280,720]],
+ videos:[{f:"v01",w:1280,h:720}],video:"https://peertube.watch/w/cHJvN6bwRL2y6qjgvctnUA",
+ lead:"Un jardin nocturne autour d'un aquarium lumineux : plusieurs heures d'improvisation musicale dans un mapping de lumière et d'eau.",
+ client:"Collectif Ayekan",lieu:"Stereolux, Nantes",role:"Conception technique, mapping, conception du dispositif",
+ outils:["TouchDesigner","Matériaux dichroïques"],
+ credits:[["Conception","Roman Bestion, David Daurier, Maël Pinard"],["Conception technique & mapping","Maël Pinard"],["Musique","Roman Bestion, David Daurier, Toma Gouband, Florian Tatard, Arthur Narcy"],["Collectif","Ayekan"]],
+ projet:["FluX est une installation pour improvisation numérique. Haut-parleurs, instruments électroacoustiques, tapis, coussins et transats sont disposés autour d'un objet sonore et mouvant, aquatique et lumineux.","Pendant plusieurs heures, un rituel sonore fait de textures superposées se développe dans un mapping de lumière et d'eau : une sieste sensorielle, lente et hypnotique.","Après le disque Lagoon (Astropi, 2018), une première recherche au Château Éphémère en 2019 et une résidence au Point FMR à Paris début 2020, l'installation a été présentée à Stereolux le 23 juin 2021."],
+ role_txt:["Au sein du collectif Ayekan, avec Roman Bestion et David Daurier, j'ai pris en charge toute la conception technique de l'installation : la conception du dispositif autour de l'aquarium et le mapping lumineux, réalisé sous TouchDesigner.","J'ai mené la recherche lumière et matériaux, notamment autour des matériaux dichroïques."]},
+{slug:"passengers",title:"Passengers",year:"2021",dom:["Installations artistiques"],cover:1,
+ sizes:[[1500,1000],[1500,1000],[1500,1000],[740,800],[1500,1000],[1500,1000]],
+ lead:"Un container maritime, 12 000 LEDs et des miroirs sans tain : l'œuvre itinérante de Guillaume Marmin.",
+ client:"YAM / TETRO",lieu:"Nantes, Marseille, Paris, Bruxelles, Dubaï",role:"Direction technique, LED design",
+ outils:["MadMapper","TouchDesigner","Rhino"],
+ credits:[["Direction technique","Maël Pinard"],["Artiste","Guillaume Marmin"],["Production","YAM"],["Partenaire","TETRO"]],
+ projet:["Placée dans un container ouvert des deux côtés, l'installation encadre une vue sur le site d'exposition. À l'intérieur, un kaléidoscope multiplie l'environnement et l'image du visiteur dans un paysage pixelisé."],
+ role_txt:["J'ai supervisé l'ensemble du projet technique, de la conception à la réalisation, avec un accent sur le dispositif LED : des panneaux cachés derrière des miroirs sans tain, pilotés en pixel mapping pour transformer une création vidéo en animations lumineuses.","J'ai coordonné un ingénieur mécanique pour la structure et un ingénieur électronique pour les cartes sur mesure qui gèrent les 12 000 LEDs, puis suivi l'œuvre en tournée, jusqu'à Dubaï pour l'exposition « The Stellar Odyssey » de Jaeger-LeCoultre."]},
+{slug:"au-bout-du-tunnel",title:"Au bout du tunnel",year:"2021",dom:["Installations artistiques","Lumière & architecture"],cover:1,
+ sizes:[[4961,3307],[2000,1333],[4961,3307],[4961,3307],[4961,3307]],
+ lead:"Trois illusions lumineuses dans le souterrain du château de Saumur, avec Amandine Peyresoubes.",
+ client:"Amandine Peyresoubes / Château de Saumur",lieu:"Château de Saumur",role:"Réalisation des installations lumière",
+ outils:["SketchUp","MadMapper","DMX","Raspberry Pi"],
+ credits:[["Installations lumière","Maël Pinard"],["Artiste","Amandine Peyresoubes"],["Commande","Estelle Géraud, Château de Saumur"],["Photographie","Jérémie Lusseau"]],
+ projet:["Une légende raconte qu'un tunnel partirait du château et passerait sous la Loire. L'installation met ce mythe en scène avec trois mirages de profondeur qui évoquent chacun l'entrée d'un passage souterrain."],
+ role_txt:["J'ai conçu les structures en bois qui accueillent les trois installations. Avec un budget serré, j'ai choisi des LED COB pour dessiner des lignes de lumière précises, le tout synchronisé par un Raspberry Pi.","Associée au miroir et au verre, avec l'effet du miroir infini, la lumière crée une perception troublante qui plonge le spectateur dans la contemplation."]},
+{slug:"recurrence",title:"Recurrence",year:"2021",dom:["Installations artistiques"],cover:1,
+ sizes:[[1024,677]],
+ lead:"Une installation de Heather Lander et Alex Augier, entre film intelligent et miroir sans tain.",
+ client:"Heather Lander & Alex Augier",lieu:"À compléter",role:"Fabrication électronique",
+ outils:["MadMapper","DMX"],
+ credits:[["Fabrication électronique","Maël Pinard"],["Artistes","Heather Lander & Alex Augier"]],
+ projet:["Dans Recurrence, le son, l'image, l'espace et le temps forment une entité synesthésique. Le rendu repose sur un écran sculptural en film intelligent et miroir sans tain : deux couches et 32 panneaux qui créent un flux en constante évolution, synchronisé avec l'audio."],
+ role_txt:["J'ai réalisé la partie contrôle des films intelligents, pilotables en DMX."]},
+{slug:"dampa",title:"Dampa",year:"2021",dom:["Spectacle vivant & musique"],cover:1,
+ sizes:[[750,422]],
+ lead:"Dispositif lumière pour le live du duo Dampa, dans une scénographie de Victor Drapeau.",
+ client:"Dampa",lieu:"Nantes",role:"Conception du dispositif lumière",
+ outils:["MadMapper","Art-Net"],
+ credits:[["Dispositif lumière","Maël Pinard"],["Scénographie","Victor Drapeau"],["Musique","Dampa"]],
+ video:"https://www.youtube.com/watch?v=7yqf0tCt7bA",
+ projet:["Le duo présente Le Tunnel, un EP synth-wave qui regarde vers les années 80 sans perdre sa modernité, accompagné d'une scénographie conçue par Victor Drapeau."],
+ todo:"Texte « mon rôle » à compléter dans Notion."},
+{slug:"coco",title:"Coco",year:"2018",dom:["Spectacle vivant & musique"],cover:1,
+ sizes:[[960,640],[640,960],[640,960],[700,470],[700,470]],
+ lead:"Un dispositif LED modulable pour la performance de Julien Desprez, entre samba et noise music.",
+ client:"La Muse en Circuit – CNCM",lieu:"Paris",role:"Conception du dispositif lumière",
+ outils:["MadMapper","Art-Net"],
+ credits:[["Conception lumière","Maël Pinard"],["Artiste","Julien Desprez"],["Collaboration","Guillaume Marmin"],["Production","La Muse en Circuit – CNCM"],["Photos","Christophe Raynaud de Lage"]],
+ projet:["Coco mêle danses samba traditionnelles et noise music, et brouille les frontières entre musique, danse et identité, dans un univers en reconstruction permanente."],
+ role_txt:["J'ai conçu un dispositif LED dont l'objectif était d'éclairer les performers et d'exister comme une sculpture lumineuse avec sa propre partition. Composé de barres modulables, il s'adapte aux scènes frontales ou circulaires, y compris hors des salles de spectacle, et tient dans deux flight cases pour les tournées internationales."]},
+{slug:"guillaume-marmin",title:"Guillaume Marmin",year:"2018–2022",dom:["Installations artistiques","Spectacle vivant & musique"],cover:1,
+ sizes:[[1200,800],[1440,961],[4500,3000],[1280,720],[1250,833],[1440,960],[1500,1000],[1920,1280],[1200,802]],
+ lead:"Cinq ans de direction technique aux côtés de l'artiste, en France et à l'international.",
+ client:"Guillaume Marmin",lieu:"France, Belgique, Géorgie, Rép. tchèque, Dubaï",role:"Direction technique, création de dispositifs lumière",
+ outils:["MadMapper","TouchDesigner","SketchUp","Fusion 360","Impression 3D"],
+ credits:[["Direction technique","Maël Pinard"],["Artiste","Guillaume Marmin"]],
+ role_txt:["Pendant plus de cinq ans, j'ai accompagné Guillaume Marmin, artiste reconnu pour ses installations immersives mêlant lumière, son et nouvelles technologies. Mon rôle : comprendre ses besoins créatifs, trouver les techniques qui servent sa vision, assurer la faisabilité, diriger les équipes, gérer le matériel et suivre les œuvres en tournée.","J'ai dirigé la conception et la fabrication de dispositifs sur mesure, LED adressables et pièces fabriquées numériquement, avec des ingénieurs spécialisés. Une forme de maîtrise d'œuvre créative."],
+ tour:[["06.2019","1.3s","Constellation, Metz","Exposition"],["10.2019","Glory Moon","Nuit Blanche, Paris","Exposition"],["10.2019","LICHT, MEHR LICHT!","Digital Tbilissi, Géorgie","Exposition"],["10.2019","Cyclic Pattern","Digital Tbilissi, Géorgie","Live AV"],["12.2019","Cyclic Pattern","Stereolux, Nantes","Live AV"],["02.2020","1.3s","Bright Brussels, Bruxelles","Exposition"],["12.2020","Passengers","Fondation Vasarely, Aix-en-Provence","Exposition"],["06.2021","Passengers","Festival Chroniques, Marseille","Exposition"],["07.2021","Passengers","Angers","Exposition"],["09.2021","Passengers","Festival Nemo, Le 104, Paris","Exposition"],["10.2021","Installation lumière","Grand Paris Express, Paris","Installation"],["11.2021","Rococo","Théâtre de Liège","Exposition"],["11.2021","Pléiades 1.3","Festival Arts Numériques, Saint-Étienne","Exposition"],["01.2022","Orfeo 5063","Théâtre de Saint-Quentin-en-Yvelines","Opéra"]]},
+{slug:"ubik",title:"Ubik",year:"2017",dom:["Spectacle vivant & musique"],cover:1,
+ sizes:[[4608,2592],[2048,1365],[2048,1365],[1363,1362],[1003,668]],
+ lead:"Encres, liquides et lumière : une performance vidéo analogique en direct avec Ping Machine.",
+ client:"Ping Machine",lieu:"Paris",role:"Création vidéo, performance live",
+ outils:["MadMapper","TouchDesigner","Rhino"],
+ credits:[["Création & performance vidéo","Maël Pinard"],["Musique","Ping Machine, Frédéric Maurin"],["Production","Pégazz & L'Hélicon"]],
+ projet:["Inspirée de Philip K. Dick, la pièce de Frédéric Maurin puise chez Messiaen, Ligeti, Grisey, Steve Coleman ou Meshuggah pour proposer un « trip » sonore et visuel."],
+ role_txt:["J'ai fabriqué les images de façon analogique, avec des matières, des liquides et de la lumière, grâce à un dispositif audio-réactif à transducteurs qui réagit au jeu des musiciens. Une régie multi-caméras filmait les dispositifs sur scène pour mixer l'ensemble en direct.","Encres, seringues, gourdes plates : un long travail de recherche sur le traitement des liquides et le tournage pour tenir une performance en live."]},
+{slug:"workshops",title:"Workshops",year:"2016–2024",dom:["Transmission"],cover:1,
+ sizes:[[2312,1756],[1080,1080],[817,510],[768,1024],[3024,4032],[3024,4032]],
+ lead:"Workshops TouchDesigner, mapping, LED et scénographie, dans les écoles et lieux de création.",
+ client:"Écoles et lieux culturels",lieu:"Nantes, La Rochelle",role:"Intervenant",
+ outils:["TouchDesigner","MadMapper"],
+ credits:[["Intervenant","Maël Pinard"],["Structures","École de Design Nantes Atlantique, Stereolux, Université La Rochelle, IUT Nantes"]],
+ extra:{h:"Interventions",list:["2022–2024 · Workshop TouchDesigner, scénographie, UX, mapping, École de Design Nantes Atlantique","2022–2024 · Workshop TouchDesigner, Master DPAN, Université La Rochelle","2022–2024 · TouchDesigner, Licence SYRDES, IUT Nantes","2022–2024 · Workshop LED mapping, Stereolux","2021 · Deux journées TouchDesigner (workshop, table ronde, live AV), Stereolux","2021 · Workshop mapping, Master DPAN, Université La Rochelle","2016–2020 · Cinétique, mapping vidéo, espaces connectés, Millumin, École de Design Nantes Atlantique","2016–2020 · Cymatique et initiation TouchDesigner, Stereolux"]}}
+,{slug:"collaborations",title:"Collaborations",year:"2017–2021",dom:["Installations artistiques","Spectacle vivant & musique"],cover:1,
+ sizes:[[1600,938],[1200,800],[2000,1125],[2000,1129]],
+ lead:"Collaborations en tant que technical manager : dates à l'étranger, suivi d'installations et offres techniques.",
+ client:"Artistes et compagnies",lieu:"France et international",role:"Technical manager",
+ outils:[],
+ credits:[["Technical manager","Maël Pinard"]],
+ subs:[
+  {i:2,title:"F(lux)",who:"Olivier Ratsi",
+   fr:{where:"Gaîté Lyrique, Paris · 2021",txt:["Une installation lumineuse d'Olivier Ratsi, présentée à la Gaîté Lyrique."],role:"Technical manager, suivi de l'installation"},
+   en:{where:"Gaîté Lyrique, Paris · 2021",txt:["A light installation by Olivier Ratsi, shown at the Gaîté Lyrique."],role:"Technical manager, installation follow-up"}},
+  {i:3,title:"Liminal Scope",who:"Hovver",
+   fr:{where:"",txt:["Le collectif Hovver, basé à Brooklyn, propose avec Liminal Scope une expérience sensorielle et immersive, captivante et proche du surnaturel : trois anneaux cadrent la lumière en mouvement, sur une partition de fréquences, de rythmes et de dégradés de couleurs."],role:"Technical manager, dates à l'étranger"},
+   en:{where:"",txt:["With Liminal Scope, the Brooklyn-based collective Hovver creates a captivating, near-supernatural sensory experience: three rings frame moving light, set to a score of frequencies, rhythms and colour gradients."],role:"Technical manager, touring dates"}},
+  {i:1,title:"Entropy",who:"Dida Markovic, Dopplereffekt, Antivj",
+   fr:{where:"Conférence art & science · 2017",txt:["Une conférence de l'astronome et cosmologiste Dida Markovic, avec une musique composée et jouée en direct par Dopplereffekt, et des visualisations de vraies données astronomiques conçues par le label Antivj avec un groupe de creative coders mené par Elie Zananiri."],role:"Technical manager, dates à l'étranger"},
+   en:{where:"Art-science lecture · 2017",txt:["A lecture by astronomer and cosmologist Dr Dida Markovic, with music composed and performed live by Dopplereffekt, and visualisations of real astronomical data designed by the Antivj label with a group of creative coders led by Elie Zananiri."],role:"Technical manager, touring dates"}},
+  {i:4,title:"Kid Birds",who:"Eric Minh Cuong Castaing × David Daurier",
+   fr:{where:"",txt:["Une projection « holographique » d'enfants à taille réelle qui dansent des mouvements de Beach Birds de Merce Cunningham : une expérience physique qui trouble les repères, où les corps semblent danser pour vous."],role:"Aide à la conception & scénographie numérique, avec Pierre Gufflet"},
+   en:{where:"",txt:["A “holographic” projection of life-size children dancing movements from Merce Cunningham's Beach Birds: a physical experience that unsettles your bearings, as if the bodies were dancing for you."],role:"Design support & digital set design, with Pierre Gufflet"}}]}
+,{slug:"lab-previz",lab:true,nopage:true,title:"Virtuel au Réel",year:"2025",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Prévisualisation 3D et projecteurs DMX pilotés en direct."},
+{slug:"lab-lens",lab:true,nopage:true,title:"Optique",year:"2025",dom:["Lab"],cover:1,sizes:[[3024,4032]],videos:[],
+ lead:"Essais optiques avec une lentille de Fresnel."},
+{slug:"lab-holo",lab:true,nopage:true,title:"Holographique Box",year:"2025",dom:["Lab"],cover:1,sizes:[[3024,4032]],videos:[{f:"v01",w:720,h:1280},{f:"v02",w:720,h:1280},{f:"v03",w:720,h:1280}],
+ lead:"Découpe, assemblage et premiers essais d'un caisson holographique à l'atelier."},
+{slug:"lab-advatek",lab:true,nopage:true,title:"Custom LED",year:"2025",dom:["Lab"],cover:1,sizes:[[3024,4032],[3024,4032],[3024,4032],[4032,3024]],videos:[],
+ lead:"Un boîtier de contrôle LED avec carte Advatek."},
+{slug:"lab-brightsign",lab:true,nopage:true,title:"BrightSign Panel",year:"2025",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Test d'interactivité avec un player BrightSign."},
+{slug:"lab-iocore",lab:true,nopage:true,title:"ioCore",year:"2025",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Tests d'entrées et sorties pour piloter un dispositif vidéo."},
+{slug:"lab-breguet",lab:true,nopage:true,title:"Boutique Luxe",year:"2025",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Intégration d'un capteur dans un prototype en plexiglas."},
+{slug:"lab-sensor",lab:true,nopage:true,title:"Hall sensor",year:"2025",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Test d'un capteur sans contact."},
+{slug:"lab-mapping",lab:true,nopage:true,title:"Mapping sur buste",year:"2024",dom:["Lab"],cover:1,sizes:[[3024,4032],[3024,4032],[3024,4032],[3024,4032],[3024,4032],[3024,4032]],videos:[],
+ lead:"Calibration 3D et projection mapping sur un buste : calage, tests de matières et de couleurs."},
+{slug:"lab-led-vitrine",lab:true,nopage:true,title:"Vitrine LED",year:"2023",dom:["Lab"],cover:1,sizes:[[3024,4032],[3024,4032]],videos:[{f:"v01",w:720,h:1280},{f:"v02",w:1080,h:1080}],
+ lead:"Tubes LED en triangle, tests à l'atelier et timelapse pour une vitrine Cupra."},
+{slug:"lab-interactive-wall",lab:true,nopage:true,title:"Mur interactif",year:"2023",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:1080,h:1080},{f:"v02",w:1080,h:1080}],
+ lead:"Une projection au sol et au mur qui réagit aux déplacements du public."},
+{slug:"lab-fusion360",lab:true,nopage:true,title:"Fusion 360",year:"2023",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:720,h:1280}],
+ lead:"Modélisation et rendu d'un boîtier de dispositif dans Fusion 360."},
+{slug:"lab-bras-articule",lab:true,nopage:true,title:"Bras articulé",year:"2023",dom:["Lab"],cover:1,sizes:[[4080,3072],[3072,4080],[4080,3072],[4080,3072],[4080,3072]],videos:[],
+ lead:"Un bras articulé motorisé pour écran, de l'électronique à l'assemblage."},
+{slug:"lab-manette",lab:true,nopage:true,title:"Manette",year:"2023",dom:["Lab"],cover:1,sizes:[[758,362],[650,583]],videos:[{f:"v01",w:634,h:886}],
+ lead:"Conception d'une manette sur mesure : électronique embarquée et coque imprimée en 3D."},
+{slug:"lab-integration-meuble",lab:true,nopage:true,title:"Intégration mobilier",year:"2023",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:682,h:882}],
+ lead:"Intégration d'un écran et de commandes dans un meuble, modélisée dans Fusion 360."},
+{slug:"lab-slider-screen",lab:true,nopage:true,title:"Écran sur rail",year:"2023",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:554,h:894}],
+ lead:"Un écran monté sur un rail coulissant, étude mécanique dans Fusion 360."},
+{slug:"lab-digicode",lab:true,nopage:true,title:"Digicode",year:"2022",dom:["Lab"],cover:1,sizes:[[3072,4080],[3024,4032]],videos:[],proj:"le-grand-numero",
+ lead:"Un digicode sur mesure, du prototype à l'installation pour une activation de marque."},
+{slug:"lab-hack-telepone",lab:true,nopage:true,title:"Téléphone hack",year:"2022",dom:["Lab"],cover:1,sizes:[[4080,3072],[3024,4032]],videos:[],proj:"le-grand-numero",
+ lead:"Un clavier de téléphone démonté et reconnecté pour Le Grand Numéro."},
+{slug:"lab-pad-custom",lab:true,nopage:true,title:"Pad sur mesure",year:"2022",dom:["Lab"],cover:1,sizes:[[1516,914],[1515,844],[3024,4032]],videos:[],proj:"le-grand-numero",
+ lead:"Un pad de trois boutons, modélisé puis câblé, pour Le Grand Numéro."},
+{slug:"lab-selecteur-print3d",lab:true,nopage:true,title:"Sélecteur 3D",year:"2022",dom:["Lab"],cover:1,sizes:[[1520,850],[1024,684],[3024,4032]],videos:[],proj:"le-grand-numero",
+ lead:"Un bouton rotatif imprimé en 3D, du modèle à l'intégration pour Le Grand Numéro."},
+{slug:"lab-digidot",lab:true,nopage:true,title:"Digidot",year:"2022",dom:["Lab"],cover:1,sizes:[[3024,4032]],videos:[],
+ lead:"Tests de pilotage LED avec un contrôleur Digidot."},
+{slug:"lab-flux",lab:true,nopage:true,title:"FluX, recherche",year:"2021",dom:["Lab"],cover:0,sizes:[],videos:[{f:"v01",w:552,h:910}],proj:"flux",
+ lead:"Recherche lumière et eau pour l'installation FluX."},
+{slug:"lab-helico",lab:true,title:"Hélico",year:"2024",dom:["Lab"],cover:1,
+ sizes:[[1792,2390],[2390,1792],[1792,2390],[2390,1792],[3024,4032],[1291,916]],
+ lead:"Un cockpit d'hélicoptère à taille d'enfant, du croquis au jardin en trois semaines.",
+ client:"Projet personnel",lieu:"Nantes",role:"Conception, modélisation, fabrication, électronique",
+ outils:["Fusion 360","Contreplaqué","Électronique"],
+ credits:[["Conception & fabrication","Maël Pinard"]],
+ projet:["Un projet perso mené en janvier 2024 : croquis à la main, modélisation dans Fusion 360, plans cotés, découpe et assemblage du contreplaqué, essais de couleur dans le jardin, puis la version finale en bleu.","Le tableau de bord est un vrai pupitre : boutons, voyants, bargraph LED, manche et instruments, câblés et soudés à l'atelier."],
+ todo:"Texte à valider."}
+];
+/* ===== English (mêmes projets, champs traduits) ===== */
+const EN = {
+"lab-previz":{title:"Virtual to Real",lead:"3D previsualisation and DMX fixtures driven live."},
+"lab-lens":{title:"Optics",lead:"Optical tests with a Fresnel lens."},
+"lab-holo":{title:"Holographic Box",lead:"Cutting, assembling and first tests of a holographic cabinet in the workshop."},
+"lab-advatek":{title:"Custom LED",lead:"An LED control box with an Advatek board."},
+"lab-brightsign":{title:"BrightSign Panel",lead:"Interactivity test with a BrightSign player."},
+"lab-iocore":{lead:"Input/output tests to drive a video device."},
+"lab-breguet":{title:"Luxury Boutique",lead:"Sensor integration in a Plexiglas prototype."},
+"lab-sensor":{title:"Hall sensor",lead:"Testing a contactless sensor."},
+"lab-led-vitrine":{title:"LED showcase",lead:"Triangular LED tubes, workshop tests and a time-lapse for a Cupra shop window."},
+"lab-interactive-wall":{title:"Interactive wall",lead:"A floor and wall projection that reacts to people moving through it."},
+"lab-fusion360":{lead:"Modelling and rendering a device enclosure in Fusion 360."},
+"lab-bras-articule":{title:"Articulated arm",lead:"A motorised articulated arm for a screen, from electronics to assembly."},
+"lab-manette":{title:"Controller",lead:"Designing a custom controller: embedded electronics and a 3D-printed shell."},
+"lab-integration-meuble":{title:"Furniture integration",lead:"Fitting a screen and controls into a piece of furniture, modelled in Fusion 360."},
+"lab-slider-screen":{title:"Sliding screen",lead:"A screen mounted on a sliding rail, mechanical study in Fusion 360."},
+"lab-mapping":{title:"Bust mapping",lead:"3D calibration and projection mapping on a bust: alignment, material and colour tests."},
+"lab-digicode":{title:"Keypad lock",lead:"A custom keypad lock, from prototype to installation for a brand activation."},
+"lab-hack-telepone":{title:"Phone Hack",lead:"A phone keypad taken apart and rewired for Le Grand Numéro."},
+"lab-pad-custom":{title:"Custom pad",lead:"A three-button pad, modelled then wired, for Le Grand Numéro."},
+"lab-selecteur-print3d":{title:"3D Selector",lead:"A 3D-printed rotary knob, from model to integration for Le Grand Numéro."},
+"lab-digidot":{lead:"LED control tests with a Digidot controller."},
+"lab-flux":{title:"FluX, research",lead:"Light and water research for the FluX installation."},
+"lab-helico":{title:"Helicopter",lead:"A child-size helicopter cockpit, from sketch to garden in three weeks.",client:"Personal project",role:"Design, modelling, fabrication, electronics",outils:["Fusion 360","Plywood","Electronics"],
+ credits:["Design & fabrication"],
+ projet:["A personal project from January 2024: hand sketches, Fusion 360 modelling, dimensioned drawings, cutting and assembling the plywood, colour tests in the garden, then the final blue version.","The dashboard is a real control panel: buttons, indicator lights, an LED bargraph, a joystick and gauges, wired and soldered in the workshop."],
+ todo:"Text to be confirmed."},
+"pont-de-la-blanche":{lead:"41 light tubes on a former railway bridge: a passing train by day, a moment of remembrance by night.",lieu:"Pont de la Blanche, Bertrix (Belgium)",role:"Technical design, 3D previsualisation, system architecture, power distribution, lighting programming",
+ credits:["Technical design, system architecture & lighting programming","Structures & fabrication","Project owner"],
+ projet:["The Pont de la Blanche carries the former 163A railway line, tied to the region's slate and mining history. Today it is a landmark around the Morépire site in Bertrix, Belgium.","The lighting reveals the structure with modules of light tubes on the bridge and around the old inn below. Without retelling the history literally, the sequences recall the memory of the railway: slow appearances, breathing light, a train crossing the landscape.","By day, a livelier animation evokes the passing train. At dusk, the two programmes alternate. At night, until two hours after sunset, slow fades and colour gradients create a moment of remembrance."],
+ role_txt:["I handled the technical lighting design, 3D previsualisation, system architecture and programming. The installation has 41 satin PMMA tubes fitted with RGBW LEDs: 30 on the bridge in six modules of five, and 11 of varying heights around the inn.","I designed the power distribution and control: 41 DMX LED drivers. A Nicolaudie DINA-DR2 controller switches the installation on at sunrise and off two hours after sunset, all year round."]},
+"museum-connections":{lead:"A two-way hologram inside a cabinet: at the Museum Connections fair, visitors talk live with a person filmed in Nantes.",lieu:"Museum Connections, Paris · studio in Nantes",role:"Technical direction, real-time streaming R&D, TouchDesigner development, integration",
+ outils:["TouchDesigner","WebRTC","OBS","NDI"],credits:["Technical direction","Development","Set design & client","Holographic device fabrication"],
+ projet:["For its stand at the Museum Connections fair, The Immersers applied to itself what it offers its clients: turning a place into a destination. At the heart of the stand, a lacquered cabinet hides a screen and an optical film angled at 45°. Inside a miniature set lit like a scale model, the person filmed in Nantes appears as a hologram at their desk and answers visitors live, sound and image, both ways.","The challenge: a believable presence, with no trace of technology on screen and no lag breaking the conversation."],
+ role_txt:["I led the technical side from R&D to operation. Consumer video-call tools add overlays and handle compression poorly, so we built a custom WebRTC solution with developer Gustave Pousse.","I designed both kits, a small capture studio in Nantes and the cabinet integration in Paris, and drew the housing for the screen and 45° film, built by Valentin under my supervision. With no dedicated line at the fair, the network relied on 5G: I sized the streams and set up two carriers to switch between."]},
+"ocean-race-europe":{lead:"An immersive offshore racing cockpit: four screens, a selector and day and night scenarios, all driven by a single 4K video player.",lieu:"Carquefou, then race stopovers",role:"Programming, interactive scenarios, lighting control, integration",outils:["BrightSign XC4055","GPIO","Relays","Lighting"],
+ credits:["Programming, interactivity & integration","Agency","Event"],
+ projet:["For The Ocean Race Europe, the Novelty agency built a replica racing cockpit that follows the race from port to port. Visitors sit among the winches and instrument screens: the sea rolls past the portholes, the screens show charts and weather, and the light shifts from day to night."],
+ role_txt:["I programmed the whole cockpit on a four-output BrightSign player: two 65\" screens behind the portholes for immersion, and two 24\" instrument screens for marine charts and weather.","The host runs the experience from a touch selector: visitor welcome, race course presentation, day sailing, night sailing, and a full sequence chaining the scenarios. Each scenario also switches the lighting through the player's GPIO: white ceiling LEDs by day, only the red dashboard light at night, as on board.","I documented the setup in a wiki, covering wiring, scenarios and remote updates, so the team could update content during the tour."]},
+"breguet":{lead:"“Les Tiroirs du Temps”, an interactive installation for the 250th anniversary of watchmaker Breguet.",lieu:"Shanghai, Geneva, Paris, London, New York",role:"Interactive devices, scenography, electronics",
+ projet:["At 61FPS, I supported the international rollout of the interactive installation “Les Tiroirs du Temps” (The Drawers of Time), shown in turn in Shanghai, Geneva, Paris, London and New York.", "Halfway between a museum and a retail space, the scenography highlighted the major technical innovations and landmark inventions in the brand’s history. Each drawer invited visitors to discover a craft, a mechanism or a watchmaking breakthrough through an interactive experience.", "In all, ten custom interactive devices were designed to deliver a smooth, robust experience suited to the operating constraints of an international network of luxury boutiques."]},
+"win-on-air":{lead:"Arcade games for Nike's “Air For Athletes” campaign, rolled out in Paris, Berlin, Barcelona and London.",lieu:"Paris, Berlin, Barcelona, London",role:"Technical project management, interactive devices, digital fabrication",outils:["TouchDesigner","Fusion 360","3D printing"],
+ credits:["Project management & devices","TouchDesigner app & CMS","Graphic & audiovisual content","Partner"],
+ role_txt:["At 61FPS, I designed and built custom devices integrated into the activation's set design. I supervised the sourcing of the electronics and coordinated the project for its rollout in four major European cities.","61FPS developed a TouchDesigner application with local and global leaderboards, plus a CMS to configure the pods, manage multilingual content and collect gameplay data. We worked closely with the kiosk fabrication team (KMF) to integrate the graphic design and the media supplied by studio UVS."]},
+"motion-motion":{lead:"A motion design festival at Stereolux, Nantes: taking the works off the screen.",role:"Technical direction support",
+ credits:["Technical direction support","Development","Artists","Festival"],
+ projet:["Every year in Nantes, Motion Motion brings professionals, artists and enthusiasts together around screenings, installations, talks and workshops dedicated to motion design."],
+ role_txt:["I supervised several installations technically, helping motion designers adapt their work to alternative formats that go beyond the screen."],
+ extra:{h:"Works supported",list:["<b>Starseed</b>, Dino Voodoo: a fresco depicting a cosmic journey, from Sirius to sacred geometry.","<b>Les Cariatides</b>, Vincent Viriot aka FMK7: the Erechtheion caryatid, 3D-scanned, fractured and set in motion."]}},
+"city-garage":{lead:"CUPRA turns the windows of its Paris City Garage into a holiday light show.",role:"Lighting design, LED lighting consultancy, 3D modelling",outils:["TouchDesigner","MadMapper","Fusion 360","Advatek","Ledbox","3D printing"],
+ credits:["Lighting design & LED structures","Video playback","Partners"],
+ projet:["Visible from the street and from inside, the show offers a modern take on Christmas lights, true to the brand's world."],
+ role_txt:["At 61FPS, we designed and built two custom light structures fitted into the shop window frames. My LED expertise let us respond quickly to the client, both on the look and on the dynamic control of the light.","61FPS also developed and installed a video playback system synchronised with the light show for the indoor screen."]},
+"grand-palais":{title:"Palais Augmenté",lead:"The Habeas Corpus exhibition for the 3rd edition of Palais Augmenté, at the Grand Palais.",role:"Technical project management, design and 3D modelling",outils:["Fusion 360","3D printing"],
+ credits:["Project management & screen mounts","Artists","Partners"],
+ projet:["Palais Augmenté, the digital experimentation festival run by RMN – Grand Palais and Fisheye, showcased emerging artists in the Habeas Corpus exhibition."],
+ role_txt:["I designed and built custom screen mounts for a minimal set design: running on a rail with a belt, they let each visitor adjust the screen to their height.","I also handled the technical supervision of the installations, helping the artists adapt their work to the scale of the Grand Palais."]},
+"le-grand-numero":{lead:"Twelve interactive devices for Chanel's fragrance experience at the Grand Palais Éphémère.",role:"Project management, interactive devices, 3D modelling",outils:["TouchDesigner","Fusion 360","3D printing"],
+ credits:["Project management & interactive devices","Partner"],
+ projet:["Chanel invites fragrance lovers into a festive, immersive staging of its most iconic scents."],
+ role_txt:["At 61FPS, I designed custom devices built into the set: triggers for light, sound and video sequences. A bespoke keypad, screen printing on silicone, dashboard buttons, and vintage phones hacked to play random sound sequences.","All 12 installations were networked so their status could be monitored in real time during the show. I supervised much of their integration."]},
+"l-aurore":{lead:"A floating sculpture of 150 metres of lit fabric evoking the northern lights, at Magmaa Food Hall.",role:"LED design, real-time lighting, control interface",
+ credits:["LED design, lighting & interface","Architecture & design","Project owner","Selection","MAGMAA photo"],
+ projet:["Suspended between the pillars of a century-old hall, the sculpture moves through four light scenes from dusk to night, and extends outside for passers-by."],
+ role_txt:["With the VOUS collective, I followed the project from study to delivery. The installation is made of 25 curved aluminium “cirrus” and acoustic fabrics that spread a soft, moving light.","I created generative scenes around the idea of perpetual light movement, and a tool that produces random flows punctuated by disruptive elements. Everything is run from an interface at the central bar, to fit the mood to each event."]},
+"echophone":{lead:"An augmented baritone saxophone, eight loudspeakers in a circle and interactive light: a 360° sound journey in which the musician converses with his own echo.",lieu:"Le 37e Parallèle, Tours (creation residency)",role:"Helping set up the video and lighting system",
+ credits:["Concept, composition, performance","Composition support","Technical direction, touring","Stage support, graphic design, photos","Video & lighting system (residency)"],
+ projet:["Echophone, Digression d'un Baryton, is a chamber piece for amplified baritone saxophone, between contemporary, electro-acoustic and digital music. The musician is both soloist and conductor, in dialogue with his own echo.","Eight loudspeakers arranged in a circle become instruments and form a sound sculpture around each spectator, seated inside the installation. Interactive light accompanies the journey, from the rumble of the earth to birdsong."],
+ role_txt:["In 2022 I joined the team for a creation residency at Le 37e Parallèle in Tours, helping to set up the show's video and lighting system.","I worked with TouchDesigner and Ableton Live. The piece then premiered in 2023 at the Maison de la Culture de Bourges and toured until 2026."]},
+"flux":{lead:"A night garden around a glowing water tank: hours of musical improvisation inside a mapping of light and water.",role:"Technical design, mapping, system design",outils:["TouchDesigner","Dichroic materials"],
+ credits:["Concept","Technical design & mapping","Music","Collective"],
+ projet:["FluX is an installation for digital improvisation. Loudspeakers, electro-acoustic instruments, rugs, cushions and deckchairs surround a moving object made of sound, water and light.","For several hours, a sound ritual of layered textures unfolds within a mapping of light and water: a slow, hypnotic sensory nap.","After the album Lagoon (Astropi, 2018), a first research phase at the Château Éphémère in 2019 and a residency at Point FMR in Paris in early 2020, the installation was presented at Stereolux on 23 June 2021."],
+ role_txt:["Within the Ayekan collective, with Roman Bestion and David Daurier, I led the whole technical design of the installation: the system built around the water tank and the light mapping, made in TouchDesigner.","I carried out the light and material research, notably with dichroic materials."]},
+"limbes":{lead:"An immersive video installation by Nico Neefs, at the Constellation festival in Metz.",role:"Set design, technical project management",
+ credits:["Set design & project management","Artist","Festival","Photography"],
+ projet:["Limbes questions time, cycles and our presence. Inspired by beliefs about the passage of souls, the work is a ballet of suspended worlds where bodies float at their own pace."],
+ role_txt:["With the artist, I developed the rigging for the projection surfaces and researched materials, including transparent fabrics. A double face-to-face projection merges the video layers and makes the dancers seem weightless."]},
+"passengers":{lead:"A shipping container, 12,000 LEDs and two-way mirrors: Guillaume Marmin's touring artwork.",role:"Technical direction, LED design",
+ credits:["Technical direction","Artist","Production","Partner"],
+ projet:["Set in a container open at both ends, the installation frames a view of its site. Inside, a kaleidoscope multiplies the surroundings and the visitor's own image into a pixelated landscape."],
+ role_txt:["I supervised the whole technical project from concept to completion, with a focus on the LED system: panels hidden behind two-way mirrors and driven by pixel mapping to turn a video piece into light animations.","I coordinated a mechanical engineer for the structure and an electronics engineer for the custom boards driving the 12,000 LEDs, then followed the piece on tour, all the way to Dubai for Jaeger-LeCoultre's “The Stellar Odyssey” exhibition."]},
+"au-bout-du-tunnel":{title:"Au bout du tunnel",lead:"Three light illusions in the underground passage of Saumur castle, with Amandine Peyresoubes.",lieu:"Saumur Castle",role:"Light installations",
+ credits:["Light installations","Artist","Commission","Photography"],
+ projet:["Legend has it that a tunnel runs from the castle under the Loire. The installation stages this myth with three mirages of depth, each suggesting the entrance to an underground passage."],
+ role_txt:["I designed the wooden structures holding the three pieces. On a tight budget, I chose COB LEDs to draw precise lines of light, all synchronised by a Raspberry Pi.","Combined with mirror, glass and the infinity-mirror effect, the light creates a troubling perception that draws the viewer into contemplation."]},
+"recurrence":{lead:"An installation by Heather Lander and Alex Augier, between smart film and two-way mirror.",lieu:"To be completed",role:"Electronics fabrication",
+ credits:["Electronics fabrication","Artists"],
+ projet:["In Recurrence, sound, image, space and time merge into a synaesthetic whole. The piece relies on a sculptural screen of smart film and two-way mirror: two layers and 32 panels creating an ever-changing flow, synchronised with the audio."],
+ role_txt:["I built the control system for the smart films, driven over DMX."]},
+"dampa":{lead:"Lighting rig for Dampa's live show, within a set design by Victor Drapeau.",role:"Lighting rig design",
+ credits:["Lighting rig","Set design","Music"],
+ projet:["The duo presents Le Tunnel, a synth-wave EP that looks back to the 80s while staying modern, with a set designed by Victor Drapeau."],
+ todo:"“My role” text to be completed in Notion."},
+"coco":{lead:"A modular LED rig for Julien Desprez's performance, between samba and noise music.",role:"Lighting rig design",
+ credits:["Lighting design","Artist","Collaboration","Production","Photos"],
+ projet:["Coco blends traditional samba dances with noise music, blurring the lines between music, dance and identity in a world that keeps rebuilding itself."],
+ role_txt:["I designed an LED rig meant both to light the performers and to stand as a light sculpture with its own score. Made of modular bars, it adapts to front-facing or circular stages, including non-theatre venues, and fits into two flight cases for international touring."]},
+"guillaume-marmin":{lead:"Five years as technical director alongside the artist, in France and abroad.",lieu:"France, Belgium, Georgia, Czech Republic, Dubai",role:"Technical direction, light device design",outils:["MadMapper","TouchDesigner","SketchUp","Fusion 360","3D printing"],
+ credits:["Technical direction","Artist"],
+ role_txt:["For over five years, I worked with Guillaume Marmin, an artist known for immersive installations combining light, sound and new technologies. My role: understand his creative needs, find the techniques that serve his vision, ensure feasibility, lead teams, manage equipment and follow the works on tour.","I led the design and fabrication of custom devices, addressable LEDs and digitally fabricated parts, working with specialist engineers. A kind of creative master builder."],
+ tourFmt:{"Exposition":"Exhibition","Installation":"Installation","Opéra":"Opera","Live AV":"Live AV"}},
+"ubik":{lead:"Inks, liquids and light: a live analogue video performance with Ping Machine.",role:"Video creation, live performance",
+ credits:["Video creation & performance","Music","Production"],
+ projet:["Inspired by Philip K. Dick, Frédéric Maurin's piece draws on Messiaen, Ligeti, Grisey, Steve Coleman and Meshuggah to offer a sonic and visual “trip”."],
+ role_txt:["I made the images by analogue means, with materials, liquids and light, using an audio-reactive rig with transducers that responded to the musicians. A multi-camera setup filmed the devices on stage so I could mix everything live.","Inks, syringes, flat flasks: long research into handling liquids and filming them to hold up as a live performance."]},
+"collaborations":{lead:"Collaborations as technical manager: touring dates abroad, installation follow-up and technical proposals.",client:"Artists and companies",lieu:"France and abroad",credits:["Technical manager"]},
+"workshops":{lead:"TouchDesigner, mapping, LED and set design workshops in schools and arts venues.",client:"Schools and arts venues",role:"Workshop leader",
+ credits:["Workshop leader","Venues"],
+ extra:{h:"Workshops",list:["2022–2024 · TouchDesigner, set design, UX and mapping workshop, École de Design Nantes Atlantique","2022–2024 · TouchDesigner workshop, DPAN Master's, Université La Rochelle","2022–2024 · TouchDesigner, SYRDES degree, IUT Nantes","2022–2024 · LED mapping workshop, Stereolux","2021 · Two TouchDesigner days (workshop, round table, live AV), Stereolux","2021 · Mapping workshop, DPAN Master's, Université La Rochelle","2016–2020 · Kinetics, video mapping, connected spaces, Millumin, École de Design Nantes Atlantique","2016–2020 · Cymatics and TouchDesigner introduction, Stereolux"]}}
+};
+const DOMS=["Installations artistiques","Activations de marque","Spectacle vivant & musique","Lumière & architecture","Transmission"];
+const DOM_EN={"Tous":"All","Installations artistiques":"Art installations","Activations de marque":"Brand activations","Spectacle vivant & musique":"Live performance & music","Lumière & architecture":"Light & architecture","Transmission":"Teaching","Lab":"Lab"};
+const S={
+fr:{exp_h:"Expertises",exp_list:[["Audiovisuel & lumière", "Architecture système, vidéo et mapping, pixel mapping, prévisualisation 3D"], ["Dispositifs interactifs", "LiDAR, caméras, capteurs, électronique sur mesure"], ["Logiciel temps réel", "Interopérabilité, outils génératifs, interfaces de contrôle"], ["Prototypage & fabrication", "Intégration de capteurs, PCB, fabrication numérique"], ["Transmission", "Workshops TouchDesigner"]],meth_bar:"Coordination & direction technique, de l'intention à la mise en service",meth:[["Étude", [["Audit de l'existant", "audit"], ["Besoins", "needs"], ["Faisabilité", "feas"]]], ["Conception", [["Esquisse", "sketch", "ESQ"], ["Avant-projet", "plan", "APS-APD"], ["Prototypes", "proto"]]], ["Réalisation", [["Consultation", "tender", "DCE"], ["Suivi de chantier", "site", "DET"], ["Réception", "ok", "AOR"]]], ["Exploitation", [["Mise en service", "power"], ["Formation", "train"], ["Maintenance", "tool"]]]],ph_k:[],ph_c:["De l'intention", "à la mise en service"],ph_g:["Études", "Réalisation", "Exploitation"],ph:[["Programme", "Audit, besoins, faisabilité, budget", ""], ["Conception", "Schémas, plans, prototypes", ""], ["Consultation", "Cahier des charges, DCE, analyse des offres", ""], ["Réalisation", "Suivi de chantier ou fabrication", ""], ["Mise en service", "Essais, réception, levée des réserves", ""], ["Exploitation", "Formation, maintenance, tournée", ""]],miss_list:[["Assistance à maîtrise d'ouvrage (AMO)", "Besoins, cahier des charges, choix des prestataires."], ["Maîtrise d'œuvre audiovisuelle (MOE)", "Études, plans, suivi de chantier, réception."], ["Audit & conseil", "Diagnostic de l'existant, en toute indépendance."], ["Direction technique & production", "Faisabilité, budget, coordination des équipes, tournée."]],ph_ring:"Coordination & direction technique",ph_p:"",ph_h:"Méthode",ab_p3:"",intro_h:"Ingénierie créative<br><span class=\"nw\">Audiovisuel, Lumière & <em>Interactif</em></span>",brand:"Direction technique & production",nav_proj:"Projets",nav_about:"À propos",intro_p:"J'accompagne des projets innovants, alliant sensibilité artistique et expertise technique.",
+
+ ab_h:"Faire exister une intention artistique, techniquement.",ab_p1:"Technical producer & creative technologist, basé à Nantes. J'accompagne des projets innovants, alliant sensibilité artistique et expertise technique. Mon travail inclut l'étude, la conception et la gestion de projets créatifs et techniques. Je travaille avec des artistes, des agences de communication ou événementielles.",ab_p2:"Mon rôle est de comprendre les besoins spécifiques du projet et de proposer les technologies les plus adaptées. Je conduis mes missions à la manière d'un bureau d'études en ingénierie créative.",
+ svc:"Services",doms:"Domaines",tech:"Technologies",tech_p:"TouchDesigner, MadMapper, Resolume, contrôleurs LED (Advatek, Ledbox, Digidot), ESP32, Fusion 360, Rhino, SketchUp, fabrication numérique, Prusa, Shaper Origin…",
+ miss_h:"Missions",miss_p:"AMOE (assistance à maîtrise d'œuvre) · Direction technique · Cahier des charges & suivi de réalisation",dom_list:["Installations artistiques","Lieux culturels & espaces publics","Lumière & architecture","Spectacle vivant & musique","Activations de marque"],svc_list:[["Étude & conception","Expression des besoins, faisabilité, choix des technologies, conception audiovisuelle et lumière (LED adressables, pixel mapping), architecture système et dispositifs interactifs, budget, cahier des charges, prototypes fonctionnels"],["Réalisation","Direction technique, coordination des équipes et prestataires, électronique et structures sur mesure, modélisation et impression 3D, intégration matériel et logiciel, mise en service, réception, suivi en tournée"],["Exploitation & transmission","Logiciels temps réel et outils génératifs, interfaces de contrôle et de supervision en réseau, documentation, workshops (TouchDesigner, video mapping, LED adressables)"]],
+ mail:"hello@maelpinard.fr",lb_x:"Fermer",lb_pv:"← Précédente",lb_nx:"Suivante →",
+ all:"Tous",see:"Voir le projet",back:"← Projets",projet:"Le projet",role:"Mon rôle",tours:"Tournées",th:["Date","Œuvre","Lieu","Format"],
+ sv_proj:"Voir le projet",sv_up:"Précédent",sv_dn:"Suivant",more:"Découvrir plus de projets",less:"Voir moins",ask_h:"Vous cherchez quelqu'un pour…",ask:[["…vérifier qu'une idée est faisable ?","Étude, choix des technologies et prototypes fonctionnels avant de lancer la production.","le-grand-numero"],["…faire dialoguer deux lieux en direct ?","Streaming temps réel, rendu sur mesure et plan de secours quand le réseau flanche.","museum-connections"],["…piloter vidéo, son et lumière depuis un seul système ?","Scénarios, boutons et GPIO : un dispositif que n'importe quel animateur fait tourner.","ocean-race-europe"],["…faire partir une œuvre en tournée ?","Structure, électronique sur mesure, équipe et suivi sur place, de Nantes à Dubaï.","passengers"],["…former votre équipe à TouchDesigner ?","Workshops en écoles et lieux culturels, de l'initiation au mapping LED.","workshops"]],lab_h:"Lab",lab_p:"Projets personnels, prototypes et recherches d'atelier.",lab_gh:"Code et patchs sur GitHub",sheet:"Fiche technique",cred:"Crédits",year:"Année",client:"Client",lieu:"Lieu",roleL:"Rôle",outils:"Outils",video:"Voir la vidéo",next:"Projet suivant",img:"image",filt:"Filtrer par domaine",switchTo:"Switch to English",other:"EN"},
+en:{exp_h:"Expertise",exp_list:[["Audiovisual & lighting", "System architecture, video & mapping, pixel mapping, 3D previsualisation"], ["Interactive installations", "LiDAR, cameras, sensors, custom electronics"], ["Real-time software", "Interoperability, generative tools, control interfaces"], ["Prototyping & fabrication", "Sensor integration, PCB, digital fabrication"], ["Training", "TouchDesigner workshops"]],meth_bar:"Technical coordination & direction, from intent to commissioning",meth:[["Study", [["Audit", "audit"], ["Needs", "needs"], ["Feasibility", "feas"]]], ["Design", [["Sketch", "sketch", "ESQ"], ["Outline design", "plan", "APS-APD"], ["Prototypes", "proto"]]], ["Delivery", [["Tender", "tender", "DCE"], ["Site follow-up", "site", "DET"], ["Handover", "ok", "AOR"]]], ["Operation", [["Commissioning", "power"], ["Training", "train"], ["Maintenance", "tool"]]]],ph_k:[],ph_c:["From intent", "to commissioning"],ph_g:["Study", "Delivery", "Operation"],ph:[["Brief", "Audit, needs, feasibility, budget", ""], ["Design", "Schematics, drawings, prototypes", ""], ["Tender", "Specifications, tender docs, bid analysis", ""], ["Build", "Site follow-up or fabrication", ""], ["Commissioning", "Testing, handover, snagging", ""], ["Operation", "Training, maintenance, touring", ""]],miss_list:[["Client-side advisory (AMO)", "Needs, specifications, supplier selection."], ["Design engineering (MOE)", "Studies, drawings, site follow-up, handover."], ["Audit & advice", "Assessment of existing systems, fully independent."], ["Technical direction & production", "Feasibility, budget, team coordination, touring."]],ph_ring:"Technical coordination & direction",ph_p:"",ph_h:"Method",ab_p3:"",intro_h:"Creative engineering<br><span class=\"nw\">Audiovisual, Lighting & <em>Interactive</em></span>",brand:"Technical director & producer",nav_proj:"Projects",nav_about:"About",intro_p:"I support innovative projects, combining artistic sensitivity with technical expertise.",
+
+ ab_h:"Making artistic intent work, technically.",ab_p1:"Technical producer & creative technologist based in Nantes. I support innovative projects, combining artistic sensitivity with technical expertise. My work covers the study, design and management of creative and technical projects. I work with artists and communication or event agencies.",ab_p2:"My role is to understand each project's specific needs and propose the most suitable technologies. I run my missions the way an engineering consultancy would, applied to creative engineering.",
+ svc:"Services",doms:"Fields",tech:"Technologies",tech_p:"TouchDesigner, MadMapper, Resolume, LED controllers (Advatek, Ledbox, Digidot), ESP32, Fusion 360, Rhino, SketchUp, digital fabrication, Prusa, Shaper Origin…",
+ miss_h:"Missions",miss_p:"Design team support · Technical direction · Specifications & construction follow-up",dom_list:["Art installations","Cultural venues & public spaces","Light & architecture","Performing arts & music","Brand activations"],svc_list:[["Study & design","Needs assessment, feasibility, technology choices, audiovisual and lighting design (addressable LED, pixel mapping), system architecture and interactive devices, budgeting, specifications, working prototypes"],["Delivery","Technical direction, coordination of teams and suppliers, custom electronics and structures, 3D modelling and printing, hardware/software integration, commissioning, handover, touring support"],["Operation & training","Real-time software and generative tools, networked control and monitoring interfaces, documentation, workshops (TouchDesigner, video mapping, addressable LED)"]],
+ mail:"hello@maelpinard.fr",lb_x:"Close",lb_pv:"← Previous",lb_nx:"Next →",
+ all:"All",see:"View project",back:"← Projects",projet:"The project",role:"My role",tours:"Tours",th:["Date","Work","Venue","Format"],
+ sv_proj:"See the project",sv_up:"Previous",sv_dn:"Next",more:"Discover more projects",less:"Show less",ask_h:"Looking for someone to…",ask:[["…check that an idea can actually be built?","Feasibility study, technology choices and working prototypes before production starts.","le-grand-numero"],["…connect two places live?","Real-time streaming, custom rendering and a fallback plan when the network drops.","museum-connections"],["…run video, sound and light from a single system?","Scenarios, buttons and GPIO: a setup any host can operate.","ocean-race-europe"],["…take an artwork on tour?","Structure, custom electronics, team and on-site support, from Nantes to Dubai.","passengers"],["…train your team in TouchDesigner?","Workshops in schools and arts venues, from first steps to LED mapping.","workshops"]],lab_h:"Lab",lab_p:"Personal projects, prototypes and workshop research.",lab_gh:"Code and patches on GitHub",sheet:"Tech sheet",cred:"Credits",year:"Year",client:"Client",lieu:"Location",roleL:"Role",outils:"Tools",video:"Watch the video",next:"Next project",img:"image",filt:"Filter by field",switchTo:"Passer en français",other:"FR"}};
+let L="fr";
+try{const s=localStorage.getItem("mp-lang");if(s==="fr"||s==="en")L=s;else if(!(navigator.language||"fr").toLowerCase().startsWith("fr"))L="en"}catch(_){}
+const t=k=>S[L][k];
+const dl=d=>L==="en"?DOM_EN[d]:d;
+/* champ d'un projet dans la langue courante */
+function F(p,k){
+  if(L==="en"&&EN[p.slug]&&EN[p.slug][k]!==undefined){
+    const v=EN[p.slug][k];
+    if(k==="credits")return p.credits.map((c,i)=>[v[i]||c[0],c[1]]);
+    return v;
+  }
+  return p[k];
+}
+const img=(p,i,tt)=>`img/${p.slug}/${String(i).padStart(2,"0")}${tt?"-t":""}.jpg`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ===== Textes fixes ===== */
+function applyStatic(){
+  document.documentElement.lang=L;
+  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t(el.dataset.t)});
+  document.querySelector('[data-th="intro_h"]').innerHTML=t("intro_h");
+  document.getElementById("ask-list").innerHTML=t("ask").map(([q,a,slug])=>{const pr=P.find(x=>x.slug===slug);return `<li><b>${esc(q)}</b>${pr?`<a href="#${slug}">→ ${esc(F(pr,"title"))}</a>`:""}</li>`}).join("");
+  document.getElementById("dom-list").innerHTML=t("dom_list").map(d=>`<li>${esc(d)}</li>`).join("");
+  document.getElementById("exp-list").innerHTML=t("exp_list").map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("");
+  document.getElementById("miss-list").innerHTML=t("miss_list").map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("");
+  renderMeth();
+  const b=document.getElementById("lang");b.textContent=t("other");b.setAttribute("aria-label",t("switchTo"));
+  document.getElementById("filters").setAttribute("aria-label",t("filt"));
+  document.documentElement.style.setProperty("--see",`"${t("see")}"`);
+}
+
+/* ===== Accueil ===== */
+const grid=document.getElementById("grid"), filters=document.getElementById("filters");
+let current="Tous";
+function drawGrid(){
+  grid.innerHTML=P.filter(p=>!p.lab).map(p=>`<a class="card" href="#${p.slug}" data-dom="${esc(p.dom.join("|"))}" aria-label="${esc(F(p,"title"))}, ${p.year}">
+  <img src="${img(p,p.cover,1)}" alt="" loading="lazy" width="720" height="540">
+  <span class="cap" aria-hidden="true"><b>${esc(F(p,"title"))}</b><span>${p.year} · ${esc(dl(p.dom[0]))}</span></span></a>`).join("");
+  applyFilter();
+  drawShorts();
+}
+/* ===== Lab en format Shorts : vidéo au survol, photos qui défilent sinon ===== */
+const LABS=()=>P.filter(p=>p.lab).sort((a,b)=>b.year-a.year);
+const hasV=p=>!!(p.videos&&p.videos.length);
+const poster=p=>hasV(p)?`img/${p.slug}/${p.videos[0].f}-poster.jpg`:img(p,p.cover,1);
+const vsrc=(p,v)=>`img/${p.slug}/${(v||p.videos[0]).f}.mp4`;
+const lab=document.getElementById("labgrid");
+function drawShorts(){
+  lab.innerHTML=LABS().map((p,k)=>{
+    const ids=hasV(p)?[]:p.sizes.map((_,i)=>i+1).filter(i=>i!==p.cover).slice(0,10);
+    const alts=ids.map(i=>`<img class="alt" data-src="${img(p,i,1)}" alt="">`).join("");
+    const n=ids.length+1;
+    return `<a class="short" href="#${p.nopage?"lab":p.slug}" data-k="${k}" aria-label="${esc(F(p,"title"))}, ${p.year}">
+  <img class="base" src="${poster(p)}" alt="" loading="lazy" width="720" height="1280">${alts}
+  ${hasV(p)?`<video muted loop playsinline preload="none"></video>`:""}
+  ${n>1?`<span class="bars" aria-hidden="true">${"<i></i>".repeat(n)}</span>`:""}
+  <span class="kind" aria-hidden="true">${(hasV(p)?"▶":"◧")+((p.videos||[]).length+p.sizes.length>1?" "+((p.videos||[]).length+p.sizes.length):"")}</span>
+  <span class="meta" aria-hidden="true"><b>${esc(F(p,"title"))}</b><span>${p.year}</span></span></a>`}).join("");
+  const still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  lab.querySelectorAll(".short").forEach(el=>{
+    el.addEventListener("mouseenter",()=>startShort(el));
+    if(still)el.addEventListener("mouseleave",()=>stopShort(el));
+    el.addEventListener("click",e=>{e.preventDefault();openSv(+el.dataset.k)});
+  });
+  if(!still&&"IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>es.forEach(en=>en.isIntersecting&&en.intersectionRatio>=.5?startShort(en.target):stopShort(en.target)),{threshold:[0,.5]});
+    lab.querySelectorAll(".short").forEach(el=>io.observe(el));
+  }
+}
+function startShort(el){
+  if(el._on)return;el._on=true;
+  const p=LABS()[+el.dataset.k];el.classList.add("on");
+  const v=el.querySelector("video");
+  if(v){if(!v.src){v.src=vsrc(p);v.addEventListener("playing",()=>v.classList.add("ready"),{once:true})}v.play().catch(()=>{});return}
+  const base=el.querySelector("img.base"),alts=[...el.querySelectorAll("img.alt")],bars=[...el.querySelectorAll(".bars i")];if(!alts.length)return;
+  alts.forEach(a=>{if(!a.src)a.src=a.dataset.src});
+  const slides=[base,...alts];let k=el._k||0;
+  const show=()=>{slides.forEach((s,j)=>{s.classList.toggle("vis",j===k);s.classList.remove("kb")});void slides[k].offsetWidth;slides[k].classList.add("kb");bars.forEach((b,j)=>b.classList.toggle("on",j<=k))};
+  show();clearInterval(el._t);
+  el._t=setInterval(()=>{k=(k+1)%slides.length;el._k=k;show()},1500);
+}
+function stopShort(el){
+  el._on=false;el.classList.remove("on");clearInterval(el._t);
+  const v=el.querySelector("video");if(v){v.pause();v.classList.remove("ready");try{v.currentTime=0}catch(_){}}
+}
+/* visionneuse verticale */
+const sv=document.getElementById("sv"),svStage=document.getElementById("sv-stage");
+let svK=0,svI=0,svT=null;
+function openSv(k){svK=k;sv.hidden=false;document.body.style.overflow="hidden";showSv();document.getElementById("sv-x").focus()}
+function closeSv(){sv.hidden=true;document.body.style.overflow="";clearTimeout(svT);svStage.innerHTML=""}
+function showSv(){
+  const p=LABS()[svK];clearTimeout(svT);
+  const items=[...(p.videos||[]).map(v=>({v})),...(p.cover?[p.cover]:[]).concat(p.sizes.map((_,i)=>i+1).filter(i=>i!==p.cover)).map(i=>({i}))];
+  svI=0;
+  const draw=()=>{clearTimeout(svT);const it=items[svI],one=items.length===1;
+    const bars=one?"":`<div class="bars">${items.map((_,j)=>`<i class="${j<=svI?"on":""}"></i>`).join("")}</div>`;
+    svStage.innerHTML=bars+(it.v?`<video src="${vsrc(p,it.v)}" poster="img/${p.slug}/${it.v.f}-poster.jpg" autoplay muted playsinline ${one?"loop":""}></video>`:`<img src="${img(p,it.i)}" alt="${esc(F(p,"title"))}">`);
+    if(it.v){const ve=svStage.querySelector("video");if(!one)ve.addEventListener("ended",nextItem)}else if(!one)svT=setTimeout(nextItem,2200)};
+  const nextItem=()=>{svI=(svI+1)%items.length;draw()};
+  draw();svStage.onclick=items.length>1?nextItem:null;
+  document.getElementById("sv-yr").textContent=p.year;
+  document.getElementById("sv-t").textContent=F(p,"title");
+  document.getElementById("sv-l").textContent=F(p,"lead")||"";
+  const a=document.getElementById("sv-a");a.hidden=!!p.nopage&&!p.proj;a.href="#"+(p.proj||p.slug);a.textContent=t("sv_proj")+" →";
+  document.getElementById("sv-up").setAttribute("aria-label",t("sv_up"));document.getElementById("sv-dn").setAttribute("aria-label",t("sv_dn"));
+}
+const svStep=d=>{const n=LABS().length;svK=(svK+d+n)%n;showSv()};
+document.getElementById("sv-up").onclick=()=>svStep(-1);
+document.getElementById("sv-dn").onclick=()=>svStep(1);
+document.getElementById("sv-x").onclick=closeSv;
+document.getElementById("sv-a").addEventListener("click",()=>closeSv());
+sv.addEventListener("click",e=>{if(e.target===sv)closeSv()});
+let svW=0;sv.addEventListener("wheel",e=>{e.preventDefault();const now=Date.now();if(now-svW<600||Math.abs(e.deltaY)<20)return;svW=now;svStep(e.deltaY>0?1:-1)},{passive:false});
+let svY=null;sv.addEventListener("touchstart",e=>{svY=e.touches[0].clientY},{passive:true});
+sv.addEventListener("touchend",e=>{if(svY===null)return;const dy=e.changedTouches[0].clientY-svY;if(Math.abs(dy)>60)svStep(dy<0?1:-1);svY=null});
+let expanded=false;const LIMIT=6;
+function applyFilter(){let n=0,match=0;grid.querySelectorAll(".card").forEach(c=>{const ok=current==="Tous"||c.dataset.dom.split("|").includes(current);if(ok)match++;const show=ok&&(expanded||n<LIMIT);if(ok)n++;c.hidden=!show});
+  const m=document.getElementById("more");m.parentElement.hidden=match<=LIMIT;m.textContent=t(expanded?"less":"more");}
+function drawFilters(){
+  const all=[["Tous",P.filter(p=>!p.lab).length],...DOMS.map(d=>[d,P.filter(p=>p.dom.includes(d)).length])];
+  filters.innerHTML=all.map(([d,n])=>`<button class="chip" type="button" aria-pressed="${d===current}" data-f="${esc(d)}">${esc(dl(d))}<sup>${n}</sup></button>`).join("");
+}
+filters.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;current=b.dataset.f;expanded=false;drawFilters();applyFilter();
+  try{localStorage.setItem("mp-filter",current)}catch(_){}
+});
+/* filtres masqués : on affiche toujours tous les projets */
+
+/* ===== Page projet ===== */
+const home=document.getElementById("home"), proj=document.getElementById("project");
+let gal=[];
+const btn=(p,i)=>{const[w,h]=p.sizes[i-1];return `<button type="button" data-i="${i}" aria-label="${esc(F(p,"title"))}, ${t("img")} ${i}"><img src="${img(p,i)}" alt="${esc(F(p,"title"))}, ${t("img")} ${i}" loading="lazy" width="${w}" height="${h}"></button>`};
+function gallery(p){
+  const ids=p.sizes.map((_,i)=>i+1).filter(i=>i!==p.cover);
+  const isP=i=>{const[w,h]=p.sizes[i-1];return h>w};
+  const por=ids.filter(isP), lan=ids.filter(i=>!isP(i));
+  let pairs="",solo="";
+  for(let j=0;j+1<por.length;j+=2) pairs+=`<div class="pgrid por">${btn(p,por[j])}${btn(p,por[j+1])}</div>`;
+  for(let j=0;j+1<lan.length;j+=2) pairs+=`<div class="pgrid lan">${btn(p,lan[j])}${btn(p,lan[j+1])}</div>`;
+  const l1=lan.length%2?lan[lan.length-1]:0, p1=por.length%2?por[por.length-1]:0;
+  if(l1&&p1){const r=i=>{const[w,h]=p.sizes[i-1];return (w/h).toFixed(3)};
+    solo=`<div class="pmix" style="grid-template-columns:${r(p1)}fr ${r(l1)}fr">${btn(p,p1)}${btn(p,l1)}</div>`}
+  else if(l1) solo=`<div class="psolo lan">${btn(p,l1)}</div>`;
+  else if(p1) solo=`<div class="psolo por">${btn(p,p1)}</div>`;
+  let out=pairs+solo;
+  const vids=p.videos||[];
+  const land=vids.filter(v=>v.w>=v.h), port=vids.filter(v=>v.w<v.h);
+  const vtag=v=>`<video class="vid-el" src="img/${p.slug}/${v.f}.mp4" poster="img/${p.slug}/${v.f}-poster.jpg" width="${v.w}" height="${v.h}" autoplay muted loop playsinline preload="metadata"></video>`;
+  for(let j=0;j<land.length;j+=2) out+= land[j+1]?`<div class="row">${vtag(land[j])}${vtag(land[j+1])}</div>`:`<div class="row one vrow">${vtag(land[j])}</div>`;
+  port.forEach(v=>{out+=`<div class="row one vport">${vtag(v)}</div>`});
+  return out;
+}
+function render(p){
+  const PG=P.filter(x=>!x.nopage), k=PG.indexOf(p), nx=PG[(k+1)%PG.length];
+  gal=[p.cover,...p.sizes.map((_,i)=>i+1).filter(i=>i!==p.cover)];
+  const paras=a=>(a||[]).map(x=>`<p>${x}</p>`).join("");
+  const ex=F(p,"extra"), fmt=(EN[p.slug]&&EN[p.slug].tourFmt&&L==="en")?EN[p.slug].tourFmt:null;
+  proj.innerHTML=`
+  <section class="hero">
+    <img src="${img(p,p.cover)}" alt="${esc(F(p,"title"))}" fetchpriority="high">
+    <a class="back" href="#projets" data-home>${t("back")}</a>
+    <div class="ttl"><h1>${esc(F(p,"title"))}</h1><span class="mono">${esc(dl(p.dom[0]))}</span></div>
+  </section>
+  <div class="wrap"><dl class="facts">
+    <div><dt>${t("client")}</dt><dd>${esc(F(p,"client"))}</dd></div>
+    <div><dt>${t("lieu")}</dt><dd>${esc(F(p,"lieu"))}</dd></div>
+    <div><dt>${t("year")}</dt><dd>${p.year}</dd></div>
+    <div><dt>${t("roleL")}</dt><dd>${esc(F(p,"role"))}</dd></div>
+  </dl></div>
+  <div class="wrap body">
+    <p class="lead">${esc(F(p,"lead"))}</p>
+    <div class="txt">
+      ${F(p,"projet")?`<h2 class="mono">${t("projet")}</h2>${paras(F(p,"projet"))}`:""}
+      ${F(p,"role_txt")?`<h2 class="mono">${t("role")}</h2>${paras(F(p,"role_txt"))}`:""}
+      ${F(p,"todo")?`<p class="note">${esc(F(p,"todo"))}</p>`:""}
+      ${ex?`<h2 class="mono">${esc(ex.h)}</h2><ul class="list">${ex.list.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}
+      ${p.tour?`<h2 class="mono">${t("tours")}</h2><div class="tour"><table><thead><tr>${t("th").map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${p.tour.map(r=>`<tr>${r.map((c,j)=>`<td>${esc(j===3&&fmt?(fmt[c]||c):c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}
+    </div>
+  </div>
+  <div class="wrap info">
+    <div>${F(p,"outils").length?`<h2 class="mono">${t("outils")}</h2><p class="tools">${F(p,"outils").map(esc).join(" · ")}</p>`:""}
+      ${p.video?`<a class="vid" href="${p.video}" target="_blank" rel="noopener">${t("video")} <span aria-hidden="true">↗</span></a>`:""}</div>
+    ${F(p,"credits").length?`<div><h2 class="mono">${t("cred")}</h2><dl class="cr">${F(p,"credits").map(([r,n])=>`<dt>${esc(r)}</dt><dd>${esc(n)}</dd>`).join("")}</dl></div>`:""}
+  </div>
+  ${p.subs?`<div class="wrap subs">${p.subs.map(s=>`<article class="sub"><button type="button" data-i="${s.i}" aria-label="${esc(s.title)}"><img src="${img(p,s.i)}" alt="" loading="lazy"></button>
+    <div><h3>${esc(s.title)}</h3><p class="who">${esc([s.who,(s[L]||s.fr).where].filter(Boolean).join(" · "))}</p>${(s[L]||s.fr).txt.map(x=>`<p>${esc(x)}</p>`).join("")}<p class="r">${esc((s[L]||s.fr).role)}</p></div></article>`).join("")}</div>`
+   :(p.sizes.length>1||p.videos)?`<div class="wrap gallery">${gallery(p)}</div>`:""}
+  <a class="next" href="#${nx.slug}">
+    <img src="${img(nx,nx.cover)}" alt="" loading="lazy">
+    <div class="ttl"><span class="mono">${t("next")}</span><b>${esc(F(nx,"title"))}</b></div>
+  </a>`;
+  proj.querySelectorAll(".gallery button,.sub button").forEach(b=>b.addEventListener("click",()=>openLb(p,+b.dataset.i)));
+  proj.querySelector(".hero img").addEventListener("click",()=>openLb(p,p.cover));
+}
+
+/* ===== Navigation par ancre ===== */
+function route(keepScroll){
+  const h=location.hash.slice(1), p=P.find(x=>x.slug===h&&!x.nopage);
+  if(p){home.hidden=true;proj.hidden=false;render(p);if(!keepScroll)window.scrollTo(0,0);document.title=F(p,"title")+" · Maël Pinard"}
+  else{proj.hidden=true;home.hidden=false;document.title="Maël Pinard · Ingénierie créative : audiovisuel, lumière, interactif";
+    if(h&&!keepScroll){const el=document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}}
+}
+window.addEventListener("hashchange",()=>route(false));
+
+/* ===== Langue ===== */
+function setLang(l){L=l;try{localStorage.setItem("mp-lang",l)}catch(_){}
+  applyStatic();drawFilters();drawGrid();route(true);if(!lb.hidden)showLb();if(!sv.hidden)showSv()}
+document.getElementById("more").addEventListener("click",()=>{const was=expanded;expanded=!expanded;applyFilter();if(was)document.getElementById("projets").scrollIntoView()});
+document.getElementById("lang").addEventListener("click",()=>setLang(L==="fr"?"en":"fr"));
+
+/* ===== Visionneuse ===== */
+const lb=document.getElementById("lb"), lbImg=document.getElementById("lb-img");
+let lbP=null,lbK=0;
+function openLb(p,i){lbP=p;lbK=gal.indexOf(i);showLb();lb.hidden=false;document.getElementById("lb-x").focus()}
+function showLb(){const i=gal[lbK];lbImg.src=img(lbP,i);lbImg.alt=F(lbP,"title")+", "+t("img")+" "+i;
+  const multi=gal.length>1;document.getElementById("lb-pv").hidden=!multi;document.getElementById("lb-nx").hidden=!multi}
+const step=d=>{lbK=(lbK+d+gal.length)%gal.length;showLb()};
+document.getElementById("lb-x").onclick=()=>lb.hidden=true;
+document.getElementById("lb-pv").onclick=()=>step(-1);
+document.getElementById("lb-nx").onclick=()=>step(1);
+lb.addEventListener("click",e=>{if(e.target===lb)lb.hidden=true});
+document.addEventListener("keydown",e=>{if(!sv.hidden){if(e.key==="Escape")closeSv();if(e.key==="ArrowDown"||e.key==="ArrowRight")svStep(1);if(e.key==="ArrowUp"||e.key==="ArrowLeft")svStep(-1);return}if(lb.hidden)return;if(e.key==="Escape")lb.hidden=true;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+{const ORDER=["pont-de-la-blanche","city-garage","au-bout-du-tunnel","win-on-air","l-aurore","le-grand-numero","breguet","passengers"];
+ const rk=p=>{const i=ORDER.indexOf(p.slug);return i<0?ORDER.length:i};
+ const pos=new Map(P.map((p,i)=>[p,i]));P.sort((a,b)=>rk(a)-rk(b)||pos.get(a)-pos.get(b));}
+applyStatic();drawFilters();drawGrid();route(false);
+
+
+
+function renderMeth(){const ICO={audit:'<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/>',
+needs:'<rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>',
+feas:'<path d="M3.5 16a8.5 8.5 0 0 1 17 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/><path d="M5.5 19.5h13"/>',
+sketch:'<path d="M4 20l1-4L16.5 4.5l3 3L8 19z"/><path d="M14 7l3 3"/><path d="M13 20h7" stroke-dasharray="2 2"/>',
+plan:'<rect x="3.5" y="4.5" width="17" height="15"/><path d="M3.5 10h17M10 10v9.5M14 4.5V10"/><path d="M6 7h2" />',
+proto:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/>',
+tender:'<path d="M7 3.5h8l4 4v13H7z"/><path d="M15 3.5v4h4"/><path d="M4.5 6.5v14h12"/><path d="M10 12h6M10 15.5h6"/>',
+site:'<path d="M5 20.5V4h12M5 4l4 4M17 4v4"/><path d="M15.5 8h3v3h-3z"/><path d="M3 20.5h18"/><path d="M11 20.5v-6h6v6"/>',
+ok:'<circle cx="12" cy="12" r="8.5"/><path d="M8 12.2l2.8 2.8L16.3 9.5"/>',
+power:'<path d="M12 3v8"/><path d="M7.2 6.5a7.5 7.5 0 1 0 9.6 0"/>',
+train:'<circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/>',
+tool:'<path d="M14.5 4a4.5 4.5 0 0 0-4.2 6.1L4 16.4 7.6 20l6.3-6.3A4.5 4.5 0 0 0 20 9.5l-2.7 2.7-2.9-.7-.7-2.9L16.5 4.3A4.5 4.5 0 0 0 14.5 4z"/>'};
+  document.getElementById("meth").innerHTML=t("meth").map(([h,steps],i)=>`<div class="mc"><div class="mh"><span class="mn" aria-hidden="true">${i+1}</span><h4>${esc(h)}</h4></div><ul>${steps.map(([l,ic,ab])=>`<li><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[ic]}</svg><span>${esc(l)}${ab?`<i>${ab}</i>`:""}</span></li>`).join("")}</ul></div>`).join("");
+}
+</script>
+
+</body>
+</html>
